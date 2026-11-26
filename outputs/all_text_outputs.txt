@@ -1,0 +1,223 @@
+(500, 22)
+
+
+  Wedding_ID        Date  Year  Month Month_Name   Season Day_of_Week      State       City    Venue_Type  Religion        Ceremony_Type   Catering_Type  Guest_Count  Duration_Days  Total_Cost_INR  Venue_Cost_INR  Catering_Cost_INR  Decor_Cost_INR  Photography_Cost_INR  Other_Cost_INR  Cost_Per_Guest_INR
+0    WED0001  2015-04-13  2015      4      April   Summer      Monday  Telangana  Hyderabad        Resort  Buddhist               Fusion      Vegetarian          192              2         1325800          508900             415000          188500                 69100          144300             6905.21
+1    WED0002  2015-04-19  2015      4      April   Summer      Sunday     Kerala  Kozhikode   Beach Venue      Jain               Modern      Vegetarian          509              1         3111500          780900            1309500          528400                229700          263000             6112.97
+2    WED0003  2016-02-23  2016      2   February   Winter     Tuesday        Goa     Margao         Hotel     Hindu  Destination Wedding  Non-Vegetarian          539              4         3204500         1058900            1429100          441800                284100           -9400             5945.27
+3    WED0004  2021-06-22  2021      6       June  Monsoon     Tuesday     Punjab   Ludhiana  Banquet Hall    Muslim          Traditional            Both          355              4         1753000          663200             753700          241900                143300          -49100             4938.03
+4    WED0005  2018-12-26  2018     12   December   Winter   Wednesday  Karnataka     Mysore         Hotel    Muslim               Fusion            Both          700              3         1063100          382000             345000          146600                126800           62700             1518.71
+
+                    count        mean  ...     median  skewness
+Guest_Count         500.0      503.38  ...      504.0      0.22
+Duration_Days       500.0        2.42  ...        2.0      0.58
+Total_Cost_INR      500.0  2001239.40  ...  1651750.0      1.55
+Cost_Per_Guest_INR  500.0     3952.20  ...     3662.0      0.94
+
+[4 rows x 10 columns]
+
+Missing values: 0
+Duplicate rows: 0
+
+
+Venue_Type
+Resort             72
+Hotel              70
+Heritage Palace    67
+Farmhouse          63
+Outdoor Garden     61
+Beach Venue        57
+Banquet Hall       55
+Temple Complex     55
+Name: count, dtype: int64
+
+Ceremony_Type
+Destination Wedding    114
+Court Marriage         104
+Traditional             98
+Fusion                  97
+Modern                  87
+Name: count, dtype: int64
+
+Catering_Type
+Both              177
+Vegetarian        164
+Non-Vegetarian    159
+Name: count, dtype: int64
+
+Season
+Monsoon    170
+Winter     163
+Summer     132
+Autumn      35
+Name: count, dtype: int64
+
+
+
+Correlation (guests, cost): 0.64
+Correlation (duration, cost): 0.04
+
+
+Outliers: 12
+Outliers at premium venues: 12
+
+
+Model 1 variables: 18 | Model 2 variables: 26
+
+
+MODEL 1 (no interaction)
+                                          coef     std_err  p_value
+Intercept                          1709405.258  249782.948    0.000
+Guest_Count                           3740.552     188.084    0.000
+Duration_Days                        71097.457   42429.750    0.094
+Venue_Type_Beach Venue              939486.048  206759.552    0.000
+Venue_Type_Farmhouse               -140078.546  203827.602    0.492
+Venue_Type_Heritage Palace         1016854.118  199243.015    0.000
+Venue_Type_Hotel                   -152983.554  197036.918    0.438
+Venue_Type_Outdoor Garden          -190530.259  204697.344    0.352
+Venue_Type_Resort                   861771.404  196133.138    0.000
+Venue_Type_Temple Complex          -146362.744  210562.073    0.487
+Ceremony_Type_Destination Wedding   -43933.428  149105.125    0.768
+Ceremony_Type_Fusion                -55697.650  154284.890    0.718
+Ceremony_Type_Modern                 -5056.052  159021.631    0.975
+Ceremony_Type_Traditional           265102.123  155699.185    0.089
+Catering_Type_Non-Vegetarian         90455.566  119892.029    0.451
+Catering_Type_Vegetarian            -82484.168  118481.457    0.487
+Season_Monsoon                      -58875.771  203786.255    0.773
+Season_Summer                        74430.779  211046.846    0.724
+Season_Winter                       -88370.357  205571.850    0.667
+R2: 0.531 | Adj R2: 0.514
+
+
+MODEL 2 (with interaction)
+                                           coef     std_err  p_value
+Intercept                           1673320.445  244669.463    0.000
+Guest_Count                            2936.344     689.524    0.000
+Duration_Days                         87190.436   41055.903    0.034
+Venue_Type_Beach Venue               952778.031  202214.633    0.000
+Venue_Type_Farmhouse                 -72994.475  199143.613    0.714
+Venue_Type_Heritage Palace          1071988.359  194710.833    0.000
+Venue_Type_Hotel                     -56582.390  193075.083    0.770
+Venue_Type_Outdoor Garden           -172953.370  200149.048    0.388
+Venue_Type_Resort                    902367.468  191613.295    0.000
+Venue_Type_Temple Complex           -108181.636  206166.171    0.600
+Ceremony_Type_Destination Wedding     -8437.325  145163.115    0.954
+Ceremony_Type_Fusion                 -43211.412  150631.162    0.774
+Ceremony_Type_Modern                  29816.650  155100.190    0.848
+Ceremony_Type_Traditional            224368.462  151020.718    0.138
+Catering_Type_Non-Vegetarian         133123.366  116613.321    0.254
+Catering_Type_Vegetarian               3913.349  115507.457    0.973
+Season_Monsoon                      -132177.511  197410.179    0.503
+Season_Summer                         15705.634  204164.458    0.939
+Season_Winter                       -159951.279  200114.117    0.425
+Guest x Venue_Type_Beach Venue         2159.028     886.510    0.015
+Guest x Venue_Type_Farmhouse            561.758     841.584    0.505
+Guest x Venue_Type_Heritage Palace     2601.236     849.976    0.002
+Guest x Venue_Type_Hotel               -504.348     835.245    0.546
+Guest x Venue_Type_Outdoor Garden      -281.945     827.257    0.733
+Guest x Venue_Type_Resort              1591.454     842.962    0.060
+Guest x Venue_Type_Temple Complex       292.861     891.935    0.743
+Guest x Duration                        425.404     156.236    0.007
+R2: 0.572 | Adj R2: 0.548
+
+
+                        Model 1      Model 2
+R-squared                 0.531        0.572
+Adjusted R-squared        0.514        0.548
+RMSE                1060968.228  1014080.607
+5-fold CV RMSE      1097906.482  1089774.223
+AIC                   13912.692    13883.493
+BIC                   13992.770    13997.287
+
+Partial F-test: 5.59 p-value: 8.680451181186655e-07
+
+
+                   Venue  Cost of 1 extra guest (INR)
+                   Hotel                       2432.0
+          Outdoor Garden                       2654.0
+Banquet Hall (reference)                       2936.0
+          Temple Complex                       3229.0
+               Farmhouse                       3498.0
+                  Resort                       4528.0
+             Beach Venue                       5095.0
+         Heritage Palace                       5538.0
+
+
+           name
+0      weddings
+1    venue_tier
+2  state_region
+
+
+   total_weddings   avg_cost  avg_guests  min_cost  max_cost
+0             500  2001239.0       503.0     75600  11367900
+
+       Tier  weddings   avg_cost  avg_guests  cost_per_guest
+0   Premium       196  2684537.0       517.0          5140.0
+1  Standard       304  1560692.0       494.0          3186.0
+
+        Venue_Type  weddings   avg_cost
+0      Beach Venue        57  2778307.0
+1  Heritage Palace        67  2702742.0
+2           Resort        72  2593361.0
+3            Hotel        70  1708377.0
+4        Farmhouse        63  1608117.0
+5   Temple Complex        55  1507118.0
+6     Banquet Hall        55  1505278.0
+7   Outdoor Garden        61  1440507.0
+
+    rank_no           State   Region  weddings   avg_cost  avg_guests
+0         1             Goa     West        48  2841102.0       513.0
+1         2          Punjab    North        30  2805847.0       637.0
+2         3     Maharashtra     West        32  2318559.0       476.0
+3         4           Delhi    North        33  2193061.0       465.0
+4         5     West Bengal     East        34  2063356.0       448.0
+5         6  Andhra Pradesh    South        29  2002221.0       547.0
+6         7      Tamil Nadu    South        28  1955586.0       589.0
+7         8         Haryana    North        29  1945279.0       518.0
+8         9       Rajasthan    North        35  1817620.0       579.0
+9        10          Kerala    South        30  1760153.0       486.0
+10       11       Karnataka    South        37  1704214.0       509.0
+11       12       Telangana    South        41  1658224.0       488.0
+12       13  Madhya Pradesh  Central        41  1615020.0       425.0
+13       14         Gujarat     West        25  1539960.0       428.0
+14       15   Uttar Pradesh    North        28  1497832.0       463.0
+
+   Year  weddings   avg_cost  change_pct
+0  2015        52  1884988.0         NaN
+1  2016        60  2193907.0        16.4
+2  2017        36  2151036.0        -2.0
+3  2018        60  2115573.0        -1.6
+4  2019        59  1884514.0       -10.9
+5  2020        73  1969297.0         4.5
+6  2021        54  2044341.0         3.8
+7  2022        53  1831077.0       -10.4
+8  2023        53  1966183.0         7.4
+
+     guest_band  weddings   avg_cost  cost_per_guest
+0  1) below 200        70   436526.0          3609.0
+1    2) 200-399       128  1208098.0          3981.0
+2    3) 400-599       103  2163755.0          4257.0
+3    4) 600-799       135  2756498.0          3981.0
+4       5) 800+        64  3444256.0          3720.0
+
+     segment  weddings   avg_cost  avg_guests  pct_premium_venue  pct_of_total_spend
+0  Other 90%       450  1622240.0       473.0               34.2                73.0
+1    Top 10%        50  5412230.0       776.0               84.0                27.0
+
+  day_type  weddings   avg_cost  avg_guests
+0  Weekday       352  2008908.0       503.0
+1  Weekend       148  1983001.0       505.0
+
+       Tier     venue   catering     decor  photography     other
+0   Premium  870092.0  1010472.0  399733.0     233538.0  170702.0
+1  Standard  514287.0   579324.0  234860.0     133462.0   98760.0
+
+         Ceremony_Type   Catering_Type  weddings  cost_per_guest
+0               Modern  Non-Vegetarian        22          4501.0
+1               Fusion            Both        39          4284.0
+2          Traditional      Vegetarian        38          4152.0
+3          Traditional  Non-Vegetarian        24          4107.0
+4       Court Marriage      Vegetarian        34          4019.0
+5       Court Marriage            Both        31          3958.0
+6  Destination Wedding            Both        36          3954.0
