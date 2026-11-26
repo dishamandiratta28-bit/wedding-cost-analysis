@@ -1,0 +1,501 @@
+Wedding_ID,Date,Year,Month,Month_Name,Season,Day_of_Week,State,City,Venue_Type,Religion,Ceremony_Type,Catering_Type,Guest_Count,Duration_Days,Total_Cost_INR,Venue_Cost_INR,Catering_Cost_INR,Decor_Cost_INR,Photography_Cost_INR,Other_Cost_INR,Cost_Per_Guest_INR
+WED0001,2015-04-13,2015,4,April,Summer,Monday,Telangana,Hyderabad,Resort,Buddhist,Fusion,Vegetarian,192,2,1325800,508900,415000,188500,69100,144300,6905.21
+WED0002,2015-04-19,2015,4,April,Summer,Sunday,Kerala,Kozhikode,Beach Venue,Jain,Modern,Vegetarian,509,1,3111500,780900,1309500,528400,229700,263000,6112.97
+WED0003,2016-02-23,2016,2,February,Winter,Tuesday,Goa,Margao,Hotel,Hindu,Destination Wedding,Non-Vegetarian,539,4,3204500,1058900,1429100,441800,284100,-9400,5945.27
+WED0004,2021-06-22,2021,6,June,Monsoon,Tuesday,Punjab,Ludhiana,Banquet Hall,Muslim,Traditional,Both,355,4,1753000,663200,753700,241900,143300,-49100,4938.03
+WED0005,2018-12-26,2018,12,December,Winter,Wednesday,Karnataka,Mysore,Hotel,Muslim,Fusion,Both,700,3,1063100,382000,345000,146600,126800,62700,1518.71
+WED0006,2022-09-05,2022,9,September,Monsoon,Monday,Kerala,Kochi,Resort,Christian,Traditional,Vegetarian,373,2,1247900,482900,480500,214400,81000,-10900,3345.58
+WED0007,2020-02-23,2020,2,February,Winter,Sunday,Andhra Pradesh,Tirupati,Farmhouse,Muslim,Fusion,Vegetarian,624,5,1911800,692200,696400,302700,144000,76500,3063.78
+WED0008,2020-07-14,2020,7,July,Monsoon,Tuesday,Karnataka,Mangalore,Hotel,Hindu,Traditional,Vegetarian,805,2,2944700,999600,1053400,469900,243700,178100,3658.01
+WED0009,2022-08-18,2022,8,August,Monsoon,Thursday,Kerala,Kochi,Outdoor Garden,Buddhist,Traditional,Both,398,2,504900,159200,185800,98600,56200,5100,1268.59
+WED0010,2020-09-10,2020,9,September,Monsoon,Thursday,Kerala,Kochi,Resort,Hindu,Fusion,Vegetarian,606,5,3427400,1129500,1028500,453800,176000,639600,5655.78
+WED0011,2017-09-07,2017,9,September,Monsoon,Thursday,Andhra Pradesh,Vijayawada,Hotel,Hindu,Modern,Vegetarian,1034,2,1127800,410600,467900,127300,93900,28100,1090.72
+WED0012,2021-10-20,2021,10,October,Autumn,Wednesday,Rajasthan,Jodhpur,Resort,Sikh,Modern,Both,572,3,2614200,830600,881500,278200,134600,489300,4570.28
+WED0013,2015-01-30,2015,1,January,Winter,Friday,Punjab,Amritsar,Resort,Hindu,Traditional,Vegetarian,131,2,416900,117600,133300,80700,37500,47800,3182.44
+WED0014,2019-07-26,2019,7,July,Monsoon,Friday,Goa,Margao,Hotel,Muslim,Traditional,Both,491,1,1486700,564300,458100,245800,141600,76900,3027.9
+WED0015,2023-12-24,2023,12,December,Winter,Sunday,Madhya Pradesh,Indore,Resort,Hindu,Modern,Vegetarian,766,3,2945200,846700,1291400,425000,324800,57300,3844.91
+WED0016,2021-01-23,2021,1,January,Winter,Saturday,Maharashtra,Nagpur,Resort,Hindu,Traditional,Vegetarian,603,2,1970400,604600,882300,249300,206700,27500,3267.66
+WED0017,2023-03-12,2023,3,March,Summer,Sunday,West Bengal,Durgapur,Farmhouse,Jain,Destination Wedding,Vegetarian,353,1,605200,156600,248400,64200,43500,92500,1714.45
+WED0018,2020-12-15,2020,12,December,Winter,Tuesday,Uttar Pradesh,Varanasi,Hotel,Muslim,Traditional,Vegetarian,146,3,530800,151400,168800,100300,35700,74600,3635.62
+WED0019,2019-09-14,2019,9,September,Monsoon,Saturday,Punjab,Amritsar,Temple Complex,Buddhist,Court Marriage,Non-Vegetarian,319,5,676100,196000,216100,111300,55400,97300,2119.44
+WED0020,2015-02-08,2015,2,February,Winter,Sunday,Andhra Pradesh,Visakhapatnam,Hotel,Sikh,Court Marriage,Vegetarian,711,1,1360700,530700,588000,255700,103200,-116900,1913.78
+WED0021,2022-11-21,2022,11,November,Winter,Monday,Haryana,Ambala,Banquet Hall,Christian,Court Marriage,Both,617,1,1269400,443700,559600,144000,73700,48400,2057.37
+WED0022,2018-01-20,2018,1,January,Winter,Saturday,Kerala,Kochi,Resort,Christian,Court Marriage,Both,401,1,1157500,335200,432100,220500,126400,43300,2886.53
+WED0023,2015-06-30,2015,6,June,Monsoon,Tuesday,West Bengal,Howrah,Farmhouse,Hindu,Fusion,Both,370,3,982600,349700,377500,109300,114100,32000,2655.68
+WED0024,2015-05-28,2015,5,May,Summer,Thursday,Karnataka,Mangalore,Farmhouse,Christian,Court Marriage,Non-Vegetarian,180,2,175600,53500,77300,34600,9300,900,975.56
+WED0025,2022-06-24,2022,6,June,Monsoon,Friday,Telangana,Hyderabad,Beach Venue,Hindu,Fusion,Both,305,5,773700,286300,252700,109300,48400,77000,2536.72
+WED0026,2023-12-30,2023,12,December,Winter,Saturday,Goa,Margao,Outdoor Garden,Buddhist,Modern,Vegetarian,768,2,1407700,533200,469300,255700,115700,33800,1832.94
+WED0027,2017-07-02,2017,7,July,Monsoon,Sunday,Goa,Panaji,Beach Venue,Hindu,Modern,Non-Vegetarian,484,1,4898900,1518400,2190700,752600,567000,-129800,10121.69
+WED0028,2021-07-06,2021,7,July,Monsoon,Tuesday,Rajasthan,Jaipur,Hotel,Christian,Traditional,Both,577,1,2367400,746800,1059700,264100,267400,29400,4102.95
+WED0029,2019-11-22,2019,11,November,Winter,Friday,Maharashtra,Nagpur,Resort,Hindu,Court Marriage,Non-Vegetarian,553,2,3933700,1483800,1604800,511500,281800,51800,7113.38
+WED0030,2018-04-26,2018,4,April,Summer,Thursday,West Bengal,Durgapur,Resort,Jain,Modern,Non-Vegetarian,730,1,6151200,2370800,2413300,800200,543500,23400,8426.3
+WED0031,2019-10-27,2019,10,October,Autumn,Sunday,Rajasthan,Jaipur,Temple Complex,Jain,Court Marriage,Non-Vegetarian,596,1,1011700,324700,440300,181700,62600,2400,1697.48
+WED0032,2022-02-05,2022,2,February,Winter,Saturday,Kerala,Kozhikode,Hotel,Jain,Fusion,Vegetarian,738,3,1552600,576000,500100,162400,184600,129500,2103.79
+WED0033,2020-02-09,2020,2,February,Winter,Sunday,Goa,Panaji,Resort,Sikh,Court Marriage,Both,956,2,4676000,1795100,2006300,881600,488600,-495600,4891.21
+WED0034,2020-10-22,2020,10,October,Autumn,Thursday,Goa,Vasco da Gama,Resort,Sikh,Traditional,Vegetarian,596,4,3749600,1115900,1549700,540900,401400,141700,6291.28
+WED0035,2020-01-01,2020,1,January,Winter,Wednesday,West Bengal,Durgapur,Heritage Palace,Muslim,Destination Wedding,Non-Vegetarian,303,3,1959100,718300,730100,242800,158300,109600,6465.68
+WED0036,2018-10-07,2018,10,October,Autumn,Sunday,Tamil Nadu,Coimbatore,Hotel,Christian,Court Marriage,Vegetarian,204,2,361300,127900,146700,38500,28400,19800,1771.08
+WED0037,2017-04-27,2017,4,April,Summer,Thursday,West Bengal,Kolkata,Banquet Hall,Sikh,Destination Wedding,Both,566,2,2693900,794100,965800,509600,292300,132100,4759.54
+WED0038,2023-12-21,2023,12,December,Winter,Thursday,Madhya Pradesh,Jabalpur,Heritage Palace,Jain,Modern,Vegetarian,329,2,1142700,343300,459200,160500,70300,109400,3473.25
+WED0039,2020-12-27,2020,12,December,Winter,Sunday,Karnataka,Mangalore,Banquet Hall,Hindu,Destination Wedding,Vegetarian,900,2,3996700,1108100,1355000,530500,327000,676100,4440.78
+WED0040,2018-02-13,2018,2,February,Winter,Tuesday,Andhra Pradesh,Vijayawada,Hotel,Sikh,Fusion,Non-Vegetarian,96,1,97800,38400,32600,10500,11400,4900,1018.75
+WED0041,2017-03-27,2017,3,March,Summer,Monday,Maharashtra,Mumbai,Farmhouse,Hindu,Court Marriage,Vegetarian,230,5,437100,139800,147900,59800,40400,49200,1900.43
+WED0042,2023-09-21,2023,9,September,Monsoon,Thursday,Madhya Pradesh,Bhopal,Hotel,Muslim,Fusion,Both,76,1,357300,120200,155900,49100,41400,-9300,4701.32
+WED0043,2022-01-13,2022,1,January,Winter,Thursday,Punjab,Chandigarh,Outdoor Garden,Muslim,Traditional,Both,837,1,3468700,1161600,1062000,531700,334100,379300,4144.21
+WED0044,2015-02-21,2015,2,February,Winter,Saturday,Telangana,Warangal,Hotel,Sikh,Destination Wedding,Non-Vegetarian,568,2,2431400,865800,888200,421600,285900,-30100,4280.63
+WED0045,2023-09-08,2023,9,September,Monsoon,Friday,Goa,Vasco da Gama,Beach Venue,Sikh,Destination Wedding,Both,792,2,7996800,3056700,2691600,1171300,741500,335700,10096.97
+WED0046,2018-08-24,2018,8,August,Monsoon,Friday,Maharashtra,Pune,Resort,Muslim,Destination Wedding,Non-Vegetarian,314,3,1891900,551400,570500,368600,105900,295500,6025.16
+WED0047,2023-07-03,2023,7,July,Monsoon,Monday,Uttar Pradesh,Varanasi,Heritage Palace,Muslim,Destination Wedding,Non-Vegetarian,74,2,228500,67600,88500,33700,19900,18800,3087.84
+WED0048,2018-09-16,2018,9,September,Monsoon,Sunday,Madhya Pradesh,Jabalpur,Outdoor Garden,Christian,Destination Wedding,Non-Vegetarian,307,3,542900,194500,188600,94600,63300,1900,1768.4
+WED0049,2023-04-14,2023,4,April,Summer,Friday,Tamil Nadu,Chennai,Outdoor Garden,Sikh,Fusion,Vegetarian,302,1,699300,206500,284100,78800,37200,92700,2315.56
+WED0050,2016-06-01,2016,6,June,Monsoon,Wednesday,Rajasthan,Jodhpur,Hotel,Buddhist,Destination Wedding,Vegetarian,736,1,2068600,622900,920200,259100,228200,38200,2810.6
+WED0051,2020-07-07,2020,7,July,Monsoon,Tuesday,Delhi,Noida,Banquet Hall,Hindu,Court Marriage,Vegetarian,287,3,1683500,483500,646000,238400,154400,161200,5865.85
+WED0052,2019-04-08,2019,4,April,Summer,Monday,Goa,Vasco da Gama,Outdoor Garden,Sikh,Destination Wedding,Both,597,3,2813900,1015900,1244100,339900,182300,31700,4713.4
+WED0053,2016-12-12,2016,12,December,Winter,Monday,Karnataka,Bangalore,Farmhouse,Jain,Traditional,Vegetarian,468,3,1259900,427200,433000,155200,125300,119200,2692.09
+WED0054,2022-09-16,2022,9,September,Monsoon,Friday,Uttar Pradesh,Lucknow,Resort,Muslim,Fusion,Non-Vegetarian,201,3,1369700,512300,425600,159700,98000,174100,6814.43
+WED0055,2019-12-04,2019,12,December,Winter,Wednesday,Punjab,Ludhiana,Outdoor Garden,Hindu,Destination Wedding,Both,818,2,2350900,616100,719300,336700,170600,508200,2873.96
+WED0056,2022-07-24,2022,7,July,Monsoon,Sunday,Delhi,New Delhi,Banquet Hall,Jain,Court Marriage,Both,325,5,1495500,413200,565100,215700,103900,197600,4601.54
+WED0057,2020-07-07,2020,7,July,Monsoon,Tuesday,West Bengal,Durgapur,Temple Complex,Hindu,Destination Wedding,Non-Vegetarian,480,2,594900,163100,215200,89000,57300,70300,1239.38
+WED0058,2015-05-31,2015,5,May,Summer,Sunday,Goa,Vasco da Gama,Temple Complex,Sikh,Traditional,Non-Vegetarian,436,1,2573800,961900,772600,481100,211900,146300,5903.21
+WED0059,2021-12-25,2021,12,December,Winter,Saturday,Kerala,Thiruvananthapuram,Banquet Hall,Sikh,Destination Wedding,Vegetarian,426,3,2000600,631600,809700,224400,236300,98600,4696.24
+WED0060,2016-10-10,2016,10,October,Autumn,Monday,Tamil Nadu,Madurai,Banquet Hall,Christian,Court Marriage,Both,467,4,556400,221900,243100,81300,32400,-22300,1191.43
+WED0061,2018-04-10,2018,4,April,Summer,Tuesday,Uttar Pradesh,Varanasi,Beach Venue,Jain,Fusion,Non-Vegetarian,612,2,2990500,1161200,1125100,562000,330400,-188200,4886.44
+WED0062,2018-10-24,2018,10,October,Autumn,Wednesday,Goa,Margao,Banquet Hall,Jain,Fusion,Non-Vegetarian,793,2,2241300,896200,837000,257400,196600,54100,2826.36
+WED0063,2019-03-26,2019,3,March,Summer,Tuesday,Kerala,Kozhikode,Resort,Sikh,Fusion,Both,390,2,1280000,328400,527000,218300,136700,69600,3282.05
+WED0064,2016-09-15,2016,9,September,Monsoon,Thursday,Telangana,Nizamabad,Farmhouse,Sikh,Traditional,Both,806,1,984600,371000,310100,188100,50300,65100,1221.59
+WED0065,2016-09-24,2016,9,September,Monsoon,Saturday,Haryana,Ambala,Outdoor Garden,Hindu,Destination Wedding,Non-Vegetarian,947,2,3342300,1262600,1430000,621400,256000,-227700,3529.36
+WED0066,2021-01-25,2021,1,January,Winter,Monday,Madhya Pradesh,Indore,Hotel,Hindu,Court Marriage,Vegetarian,956,3,1918700,545100,601600,379600,198100,194300,2007.01
+WED0067,2016-11-12,2016,11,November,Winter,Saturday,Delhi,Noida,Banquet Hall,Buddhist,Fusion,Vegetarian,382,3,2038800,624300,656200,312200,182700,263400,5337.17
+WED0068,2015-11-20,2015,11,November,Winter,Friday,Karnataka,Bangalore,Resort,Jain,Destination Wedding,Non-Vegetarian,647,4,1471100,423800,497700,148500,156400,244700,2273.72
+WED0069,2016-10-09,2016,10,October,Autumn,Sunday,Telangana,Nizamabad,Temple Complex,Hindu,Destination Wedding,Both,482,2,1244600,357800,531200,149300,95700,110600,2582.16
+WED0070,2021-05-31,2021,5,May,Summer,Monday,Tamil Nadu,Coimbatore,Outdoor Garden,Christian,Court Marriage,Both,352,3,314000,117600,112800,31700,34700,17200,892.05
+WED0071,2023-05-11,2023,5,May,Summer,Thursday,Maharashtra,Nagpur,Resort,Sikh,Fusion,Both,486,3,1635300,597100,657600,185900,92900,101800,3364.81
+WED0072,2023-11-05,2023,11,November,Winter,Sunday,Maharashtra,Pune,Temple Complex,Sikh,Traditional,Both,209,2,607100,167800,194200,93500,71600,80000,2904.78
+WED0073,2016-11-04,2016,11,November,Winter,Friday,Andhra Pradesh,Vijayawada,Outdoor Garden,Christian,Destination Wedding,Both,396,3,1654400,529800,515000,290200,108800,210600,4177.78
+WED0074,2021-04-01,2021,4,April,Summer,Thursday,Telangana,Warangal,Beach Venue,Christian,Traditional,Vegetarian,320,5,1581400,555000,633900,250600,170100,-28200,4941.88
+WED0075,2017-08-15,2017,8,August,Monsoon,Tuesday,Delhi,Gurgaon,Temple Complex,Sikh,Traditional,Both,375,1,1742100,618700,692300,194500,92600,144000,4645.6
+WED0076,2016-02-03,2016,2,February,Winter,Wednesday,Uttar Pradesh,Lucknow,Farmhouse,Muslim,Court Marriage,Non-Vegetarian,603,4,2886800,1023300,1100000,458200,291200,14100,4787.4
+WED0077,2020-06-27,2020,6,June,Monsoon,Saturday,Telangana,Hyderabad,Outdoor Garden,Jain,Destination Wedding,Vegetarian,756,3,1781300,563800,788400,330500,101500,-2900,2356.22
+WED0078,2019-01-09,2019,1,January,Winter,Wednesday,Kerala,Kozhikode,Outdoor Garden,Hindu,Destination Wedding,Vegetarian,258,1,1099500,290000,364800,180300,129700,134700,4261.63
+WED0079,2016-05-30,2016,5,May,Summer,Monday,Gujarat,Ahmedabad,Hotel,Jain,Modern,Both,262,3,854900,318000,286300,151700,89900,9000,3262.98
+WED0080,2016-06-16,2016,6,June,Monsoon,Thursday,Rajasthan,Jaipur,Farmhouse,Jain,Fusion,Vegetarian,924,2,1250700,379900,523100,198700,63900,85100,1353.57
+WED0081,2019-09-21,2019,9,September,Monsoon,Saturday,Karnataka,Mangalore,Hotel,Jain,Traditional,Non-Vegetarian,509,1,2070400,677000,655000,311400,240500,186500,4067.58
+WED0082,2020-11-05,2020,11,November,Winter,Thursday,Goa,Vasco da Gama,Banquet Hall,Christian,Destination Wedding,Vegetarian,540,2,3125400,832000,1271600,451200,353000,217600,5787.78
+WED0083,2016-05-31,2016,5,May,Summer,Tuesday,Karnataka,Bangalore,Temple Complex,Christian,Court Marriage,Non-Vegetarian,661,4,2001700,636700,782300,220000,198400,164300,3028.29
+WED0084,2023-01-31,2023,1,January,Winter,Tuesday,Telangana,Nizamabad,Heritage Palace,Muslim,Destination Wedding,Vegetarian,473,2,1701100,531400,534600,242700,164300,228100,3596.41
+WED0085,2020-04-26,2020,4,April,Summer,Sunday,Karnataka,Mangalore,Hotel,Hindu,Traditional,Vegetarian,560,2,2185600,812500,838100,346700,195200,-6900,3902.86
+WED0086,2018-12-19,2018,12,December,Winter,Wednesday,Delhi,Noida,Banquet Hall,Buddhist,Destination Wedding,Non-Vegetarian,664,2,1726700,563100,558100,255900,188700,160900,2600.45
+WED0087,2016-04-15,2016,4,April,Summer,Friday,Kerala,Thiruvananthapuram,Resort,Christian,Court Marriage,Non-Vegetarian,624,4,5718500,1955900,2266800,586900,657800,251100,9164.26
+WED0088,2017-01-08,2017,1,January,Winter,Sunday,Rajasthan,Jaipur,Temple Complex,Christian,Fusion,Non-Vegetarian,63,1,88300,30800,27400,15400,10400,4300,1401.59
+WED0089,2019-03-21,2019,3,March,Summer,Thursday,Kerala,Kochi,Temple Complex,Sikh,Destination Wedding,Vegetarian,524,3,1133100,443300,441300,213400,69000,-33900,2162.4
+WED0090,2015-12-01,2015,12,December,Winter,Tuesday,Maharashtra,Nagpur,Beach Venue,Christian,Destination Wedding,Non-Vegetarian,671,2,3791900,1012700,1382100,486600,369700,540800,5651.12
+WED0091,2015-07-06,2015,7,July,Monsoon,Monday,Telangana,Warangal,Banquet Hall,Muslim,Destination Wedding,Vegetarian,259,1,535100,150700,171500,67200,39000,106700,2066.02
+WED0092,2016-12-20,2016,12,December,Winter,Tuesday,Madhya Pradesh,Indore,Resort,Muslim,Destination Wedding,Both,622,5,4986500,1300500,2140500,519700,255900,769900,8016.88
+WED0093,2021-06-16,2021,6,June,Monsoon,Wednesday,Haryana,Gurugram,Beach Venue,Sikh,Court Marriage,Both,893,4,1507000,450200,633200,243900,163100,16600,1687.57
+WED0094,2016-03-09,2016,3,March,Summer,Wednesday,Delhi,Noida,Beach Venue,Muslim,Destination Wedding,Both,130,2,632200,189600,205600,95500,36700,104800,4863.08
+WED0095,2018-12-09,2018,12,December,Winter,Sunday,Andhra Pradesh,Vijayawada,Resort,Buddhist,Modern,Vegetarian,199,3,530400,144800,219500,57000,61800,47300,2665.33
+WED0096,2023-07-10,2023,7,July,Monsoon,Monday,Uttar Pradesh,Varanasi,Temple Complex,Jain,Destination Wedding,Both,421,2,457500,144700,158000,58300,24700,71800,1086.7
+WED0097,2020-01-26,2020,1,January,Winter,Sunday,Rajasthan,Udaipur,Temple Complex,Hindu,Traditional,Non-Vegetarian,224,3,264200,89600,94500,41800,30900,7400,1179.46
+WED0098,2021-05-30,2021,5,May,Summer,Sunday,Maharashtra,Pune,Temple Complex,Buddhist,Modern,Both,537,1,2320800,737000,978600,426400,275600,-96800,4321.79
+WED0099,2015-06-10,2015,6,June,Monsoon,Wednesday,Telangana,Hyderabad,Heritage Palace,Muslim,Destination Wedding,Both,585,1,3057100,1185200,1094800,542500,298100,-63500,5225.81
+WED0100,2018-10-02,2018,10,October,Autumn,Tuesday,Telangana,Nizamabad,Hotel,Hindu,Fusion,Both,933,1,1733900,655000,771000,277900,104900,-74900,1858.41
+WED0101,2018-12-03,2018,12,December,Winter,Monday,Telangana,Hyderabad,Farmhouse,Christian,Destination Wedding,Both,775,3,3673200,1088900,1309500,658100,392700,224000,4739.61
+WED0102,2022-09-08,2022,9,September,Monsoon,Thursday,Haryana,Ambala,Beach Venue,Jain,Traditional,Both,420,5,558200,219200,196100,98600,35400,8900,1329.05
+WED0103,2018-04-26,2018,4,April,Summer,Thursday,Karnataka,Bangalore,Banquet Hall,Hindu,Court Marriage,Both,571,3,1939000,658500,626600,229000,191000,233900,3395.8
+WED0104,2023-02-01,2023,2,February,Winter,Wednesday,Andhra Pradesh,Visakhapatnam,Beach Venue,Sikh,Traditional,Non-Vegetarian,1029,5,8660500,3142500,3616400,1068700,578000,254900,8416.42
+WED0105,2017-03-05,2017,3,March,Summer,Sunday,Goa,Margao,Heritage Palace,Christian,Court Marriage,Non-Vegetarian,338,1,3011200,826000,993600,483200,334600,373800,8908.88
+WED0106,2021-03-21,2021,3,March,Summer,Sunday,Uttar Pradesh,Agra,Hotel,Hindu,Court Marriage,Non-Vegetarian,218,2,1003300,273000,366800,195300,65800,102400,4602.29
+WED0107,2019-08-27,2019,8,August,Monsoon,Tuesday,Gujarat,Ahmedabad,Temple Complex,Hindu,Destination Wedding,Vegetarian,666,3,1581500,402100,695300,290900,151000,42200,2374.62
+WED0108,2018-03-21,2018,3,March,Summer,Wednesday,Karnataka,Bangalore,Heritage Palace,Sikh,Modern,Non-Vegetarian,749,1,1255000,470900,479800,216800,109100,-21600,1675.57
+WED0109,2018-05-18,2018,5,May,Summer,Friday,Rajasthan,Jaipur,Resort,Hindu,Traditional,Non-Vegetarian,1187,1,2904800,986200,878600,440200,194400,405400,2447.18
+WED0110,2021-11-23,2021,11,November,Winter,Tuesday,West Bengal,Kolkata,Beach Venue,Christian,Modern,Vegetarian,730,2,4387300,1334100,1943600,677400,460900,-28700,6010.0
+WED0111,2020-04-09,2020,4,April,Summer,Thursday,Maharashtra,Pune,Temple Complex,Hindu,Destination Wedding,Non-Vegetarian,82,1,113100,39400,35700,17900,11600,8500,1379.27
+WED0112,2018-10-18,2018,10,October,Autumn,Thursday,Gujarat,Vadodara,Heritage Palace,Buddhist,Modern,Both,540,1,3483500,903800,1450600,507800,245700,375600,6450.93
+WED0113,2018-07-16,2018,7,July,Monsoon,Monday,Tamil Nadu,Chennai,Beach Venue,Christian,Court Marriage,Both,534,2,1818800,506800,643000,323900,201200,143900,3405.99
+WED0114,2019-11-25,2019,11,November,Winter,Monday,Delhi,Noida,Beach Venue,Sikh,Destination Wedding,Non-Vegetarian,312,4,2379900,881000,973500,256800,219400,49200,7627.88
+WED0115,2018-08-08,2018,8,August,Monsoon,Wednesday,Kerala,Thiruvananthapuram,Temple Complex,Hindu,Traditional,Both,430,4,1432300,449600,577900,193600,75900,135300,3330.93
+WED0116,2019-11-17,2019,11,November,Winter,Sunday,Gujarat,Vadodara,Hotel,Christian,Traditional,Both,702,4,1759300,575200,725700,204100,91800,162500,2506.13
+WED0117,2015-05-23,2015,5,May,Summer,Saturday,Telangana,Warangal,Resort,Muslim,Traditional,Both,425,2,1938000,493900,626000,281000,147200,389900,4560.0
+WED0118,2016-07-17,2016,7,July,Monsoon,Sunday,Delhi,Gurgaon,Beach Venue,Jain,Fusion,Non-Vegetarian,715,3,3356300,932700,1267500,642200,195500,318400,4694.13
+WED0119,2017-05-28,2017,5,May,Summer,Sunday,Madhya Pradesh,Indore,Heritage Palace,Jain,Fusion,Vegetarian,175,5,324100,89400,131900,64700,34600,3500,1852.0
+WED0120,2018-11-24,2018,11,November,Winter,Saturday,Gujarat,Vadodara,Outdoor Garden,Buddhist,Traditional,Non-Vegetarian,211,1,799600,311100,316400,143400,68500,-39800,3789.57
+WED0121,2017-08-27,2017,8,August,Monsoon,Sunday,Tamil Nadu,Chennai,Temple Complex,Sikh,Traditional,Both,793,5,3311100,1101800,1297300,359700,237200,315100,4175.41
+WED0122,2020-11-23,2020,11,November,Winter,Monday,Madhya Pradesh,Indore,Hotel,Sikh,Destination Wedding,Vegetarian,507,3,1363800,480100,479600,256100,142700,5300,2689.94
+WED0123,2019-11-08,2019,11,November,Winter,Friday,Karnataka,Bangalore,Hotel,Jain,Traditional,Both,206,2,427900,117400,188400,52400,49800,19900,2077.18
+WED0124,2017-10-23,2017,10,October,Autumn,Monday,Rajasthan,Jaipur,Outdoor Garden,Muslim,Court Marriage,Vegetarian,800,3,2432500,791500,791300,472300,147900,229500,3040.62
+WED0125,2018-10-14,2018,10,October,Autumn,Sunday,Madhya Pradesh,Jabalpur,Banquet Hall,Jain,Traditional,Vegetarian,96,3,459300,167900,156000,55600,41400,38400,4784.38
+WED0126,2022-01-12,2022,1,January,Winter,Wednesday,Maharashtra,Pune,Outdoor Garden,Jain,Fusion,Non-Vegetarian,300,2,1762400,519200,548000,186800,142400,366000,5874.67
+WED0127,2021-10-20,2021,10,October,Autumn,Wednesday,Tamil Nadu,Coimbatore,Temple Complex,Muslim,Fusion,Both,403,2,1973300,532000,701700,308200,142700,288700,4896.53
+WED0128,2017-10-12,2017,10,October,Autumn,Thursday,Rajasthan,Udaipur,Banquet Hall,Muslim,Traditional,Non-Vegetarian,563,3,1439100,567600,626500,261000,166000,-182000,2556.13
+WED0129,2020-08-02,2020,8,August,Monsoon,Sunday,Tamil Nadu,Chennai,Heritage Palace,Jain,Destination Wedding,Non-Vegetarian,559,1,984000,320600,437900,119600,73500,32400,1760.29
+WED0130,2022-05-03,2022,5,May,Summer,Tuesday,Uttar Pradesh,Varanasi,Outdoor Garden,Buddhist,Destination Wedding,Both,73,2,190500,72800,77900,33600,14400,-8200,2609.59
+WED0131,2017-03-08,2017,3,March,Summer,Wednesday,Punjab,Chandigarh,Outdoor Garden,Christian,Court Marriage,Vegetarian,534,5,2141600,625300,960200,359900,124900,71300,4010.49
+WED0132,2023-11-30,2023,11,November,Winter,Thursday,West Bengal,Howrah,Temple Complex,Christian,Court Marriage,Vegetarian,253,4,842600,261400,257900,87500,84200,151600,3330.43
+WED0133,2016-09-02,2016,9,September,Monsoon,Friday,Kerala,Thiruvananthapuram,Farmhouse,Jain,Court Marriage,Non-Vegetarian,677,2,1447300,447100,568000,266700,132500,33000,2137.81
+WED0134,2020-06-29,2020,6,June,Monsoon,Monday,Kerala,Kozhikode,Outdoor Garden,Buddhist,Court Marriage,Non-Vegetarian,67,3,157300,55200,70300,24900,16600,-9700,2347.76
+WED0135,2015-04-20,2015,4,April,Summer,Monday,Madhya Pradesh,Jabalpur,Outdoor Garden,Jain,Destination Wedding,Both,642,3,2071100,741900,802600,242400,194700,89500,3226.01
+WED0136,2016-08-28,2016,8,August,Monsoon,Sunday,Haryana,Gurugram,Banquet Hall,Buddhist,Modern,Both,767,2,967600,244600,335800,111400,95100,180700,1261.54
+WED0137,2020-04-15,2020,4,April,Summer,Wednesday,Goa,Vasco da Gama,Farmhouse,Buddhist,Traditional,Both,262,2,1239700,398900,442000,242600,101900,54300,4731.68
+WED0138,2022-07-31,2022,7,July,Monsoon,Sunday,Kerala,Thiruvananthapuram,Heritage Palace,Buddhist,Fusion,Vegetarian,302,3,898600,351600,402000,159200,89300,-103500,2975.5
+WED0139,2020-05-19,2020,5,May,Summer,Tuesday,Uttar Pradesh,Agra,Outdoor Garden,Christian,Court Marriage,Non-Vegetarian,211,1,650200,249900,233500,87500,67700,11600,3081.52
+WED0140,2023-01-04,2023,1,January,Winter,Wednesday,Maharashtra,Pune,Heritage Palace,Hindu,Fusion,Both,436,2,1783800,596300,607800,197900,181700,200100,4091.28
+WED0141,2020-12-15,2020,12,December,Winter,Tuesday,Maharashtra,Nagpur,Banquet Hall,Muslim,Modern,Vegetarian,473,1,1388100,488900,445100,272700,164400,17000,2934.67
+WED0142,2020-05-09,2020,5,May,Summer,Saturday,Telangana,Warangal,Outdoor Garden,Buddhist,Modern,Non-Vegetarian,342,3,1201400,464000,376500,189100,105100,66700,3512.87
+WED0143,2016-12-18,2016,12,December,Winter,Sunday,Andhra Pradesh,Visakhapatnam,Banquet Hall,Sikh,Modern,Non-Vegetarian,654,3,2580600,982800,886200,267700,182900,261000,3945.87
+WED0144,2018-03-11,2018,3,March,Summer,Sunday,Andhra Pradesh,Vijayawada,Heritage Palace,Sikh,Court Marriage,Vegetarian,728,3,1615900,443400,596000,203200,101900,271400,2219.64
+WED0145,2021-05-14,2021,5,May,Summer,Friday,Goa,Margao,Farmhouse,Buddhist,Modern,Both,704,1,4656500,1524000,1457500,777300,293100,604600,6614.35
+WED0146,2015-01-28,2015,1,January,Winter,Wednesday,Gujarat,Ahmedabad,Resort,Christian,Destination Wedding,Non-Vegetarian,323,1,2346600,841100,708000,388100,231100,178300,7265.02
+WED0147,2018-06-10,2018,6,June,Monsoon,Sunday,Delhi,Noida,Outdoor Garden,Muslim,Destination Wedding,Both,170,2,877500,267800,292300,171800,73200,72400,5161.76
+WED0148,2019-08-31,2019,8,August,Monsoon,Saturday,Punjab,Ludhiana,Heritage Palace,Buddhist,Court Marriage,Both,923,2,6557600,2225500,2741800,1000400,570300,19600,7104.66
+WED0149,2016-04-04,2016,4,April,Summer,Monday,Andhra Pradesh,Tirupati,Resort,Hindu,Court Marriage,Both,694,2,2515700,672800,832200,398300,141800,470600,3624.93
+WED0150,2020-02-01,2020,2,February,Winter,Saturday,Goa,Panaji,Beach Venue,Muslim,Court Marriage,Non-Vegetarian,627,3,1530500,548700,550000,278000,156400,-2600,2440.99
+WED0151,2018-11-12,2018,11,November,Winter,Monday,Maharashtra,Pune,Banquet Hall,Buddhist,Traditional,Vegetarian,533,2,657900,240400,272900,130200,62600,-48200,1234.33
+WED0152,2020-01-12,2020,1,January,Winter,Sunday,Andhra Pradesh,Vijayawada,Hotel,Sikh,Destination Wedding,Both,1054,1,1431900,542800,455100,285400,111000,37600,1358.54
+WED0153,2023-06-25,2023,6,June,Monsoon,Sunday,Tamil Nadu,Chennai,Heritage Palace,Hindu,Fusion,Both,1035,3,5892300,1691800,2073600,751700,681300,693900,5693.04
+WED0154,2022-05-28,2022,5,May,Summer,Saturday,Delhi,New Delhi,Banquet Hall,Sikh,Court Marriage,Vegetarian,294,2,1292000,453200,556600,160800,68600,52800,4394.56
+WED0155,2023-06-17,2023,6,June,Monsoon,Saturday,Kerala,Kochi,Outdoor Garden,Hindu,Modern,Vegetarian,1063,5,3428600,1254500,1449500,424100,381700,-81200,3225.4
+WED0156,2019-08-21,2019,8,August,Monsoon,Wednesday,Kerala,Kochi,Banquet Hall,Christian,Fusion,Both,655,5,2944100,1138600,1159700,420200,249300,-23700,4494.81
+WED0157,2019-04-11,2019,4,April,Summer,Thursday,Telangana,Nizamabad,Beach Venue,Jain,Fusion,Non-Vegetarian,202,1,594400,196600,199800,72800,65400,59800,2942.57
+WED0158,2021-04-22,2021,4,April,Summer,Thursday,Uttar Pradesh,Lucknow,Farmhouse,Sikh,Destination Wedding,Non-Vegetarian,417,1,472100,149900,167900,72500,51000,30800,1132.13
+WED0159,2021-10-13,2021,10,October,Autumn,Wednesday,West Bengal,Durgapur,Hotel,Jain,Traditional,Vegetarian,651,5,2501200,835000,930200,467600,183400,85000,3842.09
+WED0160,2017-02-17,2017,2,February,Winter,Friday,Maharashtra,Mumbai,Heritage Palace,Buddhist,Traditional,Vegetarian,762,2,5413500,1801700,2253800,747400,472900,137700,7104.33
+WED0161,2020-10-01,2020,10,October,Autumn,Thursday,Rajasthan,Udaipur,Hotel,Sikh,Destination Wedding,Both,866,1,1431600,425100,439300,266900,145900,154400,1653.12
+WED0162,2021-06-30,2021,6,June,Monsoon,Wednesday,Kerala,Kozhikode,Outdoor Garden,Buddhist,Destination Wedding,Vegetarian,250,3,546400,167700,232200,81900,52400,12200,2185.6
+WED0163,2023-02-11,2023,2,February,Winter,Saturday,Rajasthan,Udaipur,Heritage Palace,Buddhist,Destination Wedding,Vegetarian,1007,1,2745100,887300,1201100,423300,260600,-27200,2726.02
+WED0164,2022-06-30,2022,6,June,Monsoon,Thursday,Maharashtra,Mumbai,Beach Venue,Hindu,Traditional,Vegetarian,828,2,5512500,1686700,2164600,918800,513500,228900,6657.61
+WED0165,2015-01-28,2015,1,January,Winter,Wednesday,Uttar Pradesh,Lucknow,Beach Venue,Jain,Court Marriage,Vegetarian,80,4,310200,78300,130900,51900,33000,16100,3877.5
+WED0166,2020-11-17,2020,11,November,Winter,Tuesday,Delhi,New Delhi,Resort,Muslim,Modern,Both,589,3,2439900,638900,1083100,356000,163500,198400,4142.44
+WED0167,2015-11-27,2015,11,November,Winter,Friday,Rajasthan,Jodhpur,Hotel,Buddhist,Traditional,Non-Vegetarian,514,3,1438800,497100,583300,155800,157100,45500,2799.22
+WED0168,2016-01-26,2016,1,January,Winter,Tuesday,Gujarat,Vadodara,Resort,Jain,Traditional,Vegetarian,758,3,5604000,1440100,1743700,1079100,633000,708100,7393.14
+WED0169,2018-07-12,2018,7,July,Monsoon,Thursday,Maharashtra,Mumbai,Farmhouse,Hindu,Modern,Both,672,2,1892600,634000,808900,317400,166200,-33900,2816.37
+WED0170,2023-11-12,2023,11,November,Winter,Sunday,Madhya Pradesh,Bhopal,Temple Complex,Buddhist,Traditional,Vegetarian,150,2,395400,148600,138800,69900,46200,-8100,2636.0
+WED0171,2015-05-02,2015,5,May,Summer,Saturday,Goa,Margao,Heritage Palace,Buddhist,Fusion,Non-Vegetarian,283,3,1691000,595200,674900,183600,157800,79500,5975.27
+WED0172,2015-12-03,2015,12,December,Winter,Thursday,Madhya Pradesh,Bhopal,Beach Venue,Christian,Modern,Both,699,3,1591800,484100,499400,309300,129100,169900,2277.25
+WED0173,2015-12-24,2015,12,December,Winter,Thursday,Delhi,New Delhi,Heritage Palace,Muslim,Destination Wedding,Both,618,1,3071800,1023300,1196600,548100,339300,-35500,4970.55
+WED0174,2023-09-27,2023,9,September,Monsoon,Wednesday,West Bengal,Howrah,Resort,Hindu,Court Marriage,Both,680,2,2279300,672800,852400,242400,183300,328400,3351.91
+WED0175,2019-01-19,2019,1,January,Winter,Saturday,Uttar Pradesh,Lucknow,Heritage Palace,Christian,Modern,Both,775,2,1465100,574800,512500,237400,155700,-15300,1890.45
+WED0176,2022-04-20,2022,4,April,Summer,Wednesday,Gujarat,Surat,Outdoor Garden,Jain,Modern,Non-Vegetarian,667,2,3187300,892900,1106400,626200,375500,186300,4778.56
+WED0177,2020-07-04,2020,7,July,Monsoon,Saturday,Madhya Pradesh,Jabalpur,Temple Complex,Jain,Modern,Non-Vegetarian,337,2,1425300,440300,451900,222900,130400,179800,4229.38
+WED0178,2015-04-21,2015,4,April,Summer,Tuesday,Telangana,Nizamabad,Resort,Buddhist,Destination Wedding,Non-Vegetarian,348,2,2013700,759500,844300,336900,120300,-47300,5786.49
+WED0179,2016-09-23,2016,9,September,Monsoon,Friday,Rajasthan,Jodhpur,Beach Venue,Buddhist,Destination Wedding,Vegetarian,660,3,2934200,956500,1285400,496400,258400,-62500,4445.76
+WED0180,2021-01-08,2021,1,January,Winter,Friday,Gujarat,Vadodara,Hotel,Jain,Traditional,Vegetarian,723,3,2596800,714000,1017700,405900,247100,212100,3591.7
+WED0181,2023-12-06,2023,12,December,Winter,Wednesday,Goa,Margao,Banquet Hall,Sikh,Traditional,Vegetarian,373,3,2007900,709100,668900,275900,165500,188500,5383.11
+WED0182,2016-09-09,2016,9,September,Monsoon,Friday,Madhya Pradesh,Jabalpur,Heritage Palace,Christian,Traditional,Vegetarian,352,2,1769100,473100,780400,202000,127100,186500,5025.85
+WED0183,2020-06-01,2020,6,June,Monsoon,Monday,Tamil Nadu,Madurai,Hotel,Christian,Destination Wedding,Non-Vegetarian,789,4,2940100,875700,1014500,532200,170700,347000,3726.36
+WED0184,2022-08-05,2022,8,August,Monsoon,Friday,Telangana,Hyderabad,Farmhouse,Muslim,Modern,Both,213,1,466500,146500,172300,83900,43900,19900,2190.14
+WED0185,2019-06-09,2019,6,June,Monsoon,Sunday,Telangana,Warangal,Resort,Hindu,Court Marriage,Non-Vegetarian,834,3,990300,288900,401600,177900,89500,32400,1187.41
+WED0186,2019-02-07,2019,2,February,Winter,Thursday,Kerala,Kochi,Heritage Palace,Christian,Modern,Vegetarian,318,1,1889300,746100,655600,262400,146400,78800,5941.19
+WED0187,2021-12-03,2021,12,December,Winter,Friday,Gujarat,Surat,Hotel,Muslim,Fusion,Both,187,2,395600,113100,125600,54300,23700,78900,2115.51
+WED0188,2021-06-12,2021,6,June,Monsoon,Saturday,Punjab,Amritsar,Farmhouse,Sikh,Destination Wedding,Non-Vegetarian,1181,4,5561200,1534800,1807600,716700,350900,1151200,4708.89
+WED0189,2019-01-10,2019,1,January,Winter,Thursday,Punjab,Amritsar,Farmhouse,Hindu,Destination Wedding,Vegetarian,790,1,2274300,802200,824100,418400,191500,38100,2878.86
+WED0190,2018-04-11,2018,4,April,Summer,Wednesday,Maharashtra,Mumbai,Resort,Hindu,Fusion,Both,402,4,2845800,946100,902100,317100,296700,383800,7079.1
+WED0191,2023-06-27,2023,6,June,Monsoon,Tuesday,Gujarat,Vadodara,Resort,Hindu,Destination Wedding,Non-Vegetarian,214,1,1117800,426100,340700,141200,123400,86400,5223.36
+WED0192,2023-09-12,2023,9,September,Monsoon,Tuesday,Haryana,Faridabad,Temple Complex,Muslim,Modern,Both,674,1,2330400,640600,747800,281200,150300,510500,3457.57
+WED0193,2018-02-25,2018,2,February,Winter,Sunday,Gujarat,Vadodara,Farmhouse,Jain,Court Marriage,Non-Vegetarian,770,4,1562400,524800,691900,236600,176600,-67500,2029.09
+WED0194,2015-08-31,2015,8,August,Monsoon,Monday,Karnataka,Mysore,Farmhouse,Christian,Modern,Vegetarian,199,3,753800,282100,312200,126400,63500,-30400,3787.94
+WED0195,2019-08-24,2019,8,August,Monsoon,Saturday,Rajasthan,Jodhpur,Hotel,Sikh,Destination Wedding,Both,227,4,843900,322000,310700,125600,76600,9000,3717.62
+WED0196,2016-01-17,2016,1,January,Winter,Sunday,Haryana,Ambala,Temple Complex,Buddhist,Destination Wedding,Vegetarian,597,2,1474800,582900,624900,220400,107100,-60500,2470.35
+WED0197,2016-06-18,2016,6,June,Monsoon,Saturday,Kerala,Kozhikode,Temple Complex,Jain,Destination Wedding,Both,99,1,98300,33800,41800,10000,11300,1400,992.93
+WED0198,2019-10-19,2019,10,October,Autumn,Saturday,Uttar Pradesh,Lucknow,Outdoor Garden,Muslim,Modern,Vegetarian,369,3,853800,224000,341200,140800,45800,102000,2313.82
+WED0199,2023-06-21,2023,6,June,Monsoon,Wednesday,Madhya Pradesh,Jabalpur,Hotel,Muslim,Destination Wedding,Both,147,1,118300,38000,37800,14500,11500,16500,804.76
+WED0200,2016-05-08,2016,5,May,Summer,Sunday,Madhya Pradesh,Indore,Heritage Palace,Sikh,Modern,Vegetarian,355,3,1884100,559600,814200,214200,196200,99900,5307.32
+WED0201,2022-08-05,2022,8,August,Monsoon,Friday,Karnataka,Mangalore,Banquet Hall,Muslim,Traditional,Both,715,3,1064800,322300,353500,186200,121800,81000,1489.23
+WED0202,2015-12-22,2015,12,December,Winter,Tuesday,Uttar Pradesh,Lucknow,Hotel,Hindu,Modern,Both,1291,3,2738100,742000,935200,296900,243000,521000,2120.91
+WED0203,2023-09-26,2023,9,September,Monsoon,Tuesday,Punjab,Ludhiana,Outdoor Garden,Buddhist,Traditional,Vegetarian,708,2,1127400,348100,447500,201100,119000,11700,1592.37
+WED0204,2017-09-14,2017,9,September,Monsoon,Thursday,West Bengal,Kolkata,Hotel,Sikh,Court Marriage,Both,92,3,434500,117200,186500,68100,32800,29900,4722.83
+WED0205,2023-08-22,2023,8,August,Monsoon,Tuesday,Goa,Margao,Hotel,Hindu,Traditional,Vegetarian,377,2,2616500,810300,897400,448100,271300,189400,6940.32
+WED0206,2022-03-08,2022,3,March,Summer,Tuesday,West Bengal,Kolkata,Farmhouse,Jain,Court Marriage,Non-Vegetarian,135,2,283700,92700,93800,51300,24800,21100,2101.48
+WED0207,2022-08-21,2022,8,August,Monsoon,Sunday,Telangana,Nizamabad,Outdoor Garden,Buddhist,Traditional,Both,497,2,1921300,724300,593100,208700,154500,240700,3865.79
+WED0208,2018-06-20,2018,6,June,Monsoon,Wednesday,Punjab,Amritsar,Hotel,Buddhist,Modern,Vegetarian,872,2,739200,239800,260200,112200,79500,47500,847.71
+WED0209,2023-05-30,2023,5,May,Summer,Tuesday,Gujarat,Ahmedabad,Banquet Hall,Christian,Traditional,Non-Vegetarian,489,2,949800,246500,386400,149800,52600,114500,1942.33
+WED0210,2020-08-08,2020,8,August,Monsoon,Saturday,Gujarat,Ahmedabad,Temple Complex,Jain,Modern,Vegetarian,311,1,1258900,483600,505000,140400,128200,1700,4047.91
+WED0211,2017-09-28,2017,9,September,Monsoon,Thursday,Haryana,Faridabad,Temple Complex,Hindu,Destination Wedding,Non-Vegetarian,237,2,1145500,292500,481600,196300,109900,65200,4833.33
+WED0212,2023-01-29,2023,1,January,Winter,Sunday,Tamil Nadu,Coimbatore,Hotel,Christian,Fusion,Both,431,1,560900,196900,172700,68600,48300,74400,1301.39
+WED0213,2020-03-20,2020,3,March,Summer,Friday,West Bengal,Kolkata,Temple Complex,Christian,Fusion,Vegetarian,616,2,1674500,511300,575600,298800,170400,118400,2718.34
+WED0214,2020-07-13,2020,7,July,Monsoon,Monday,Gujarat,Vadodara,Resort,Muslim,Court Marriage,Vegetarian,56,2,347800,115200,137500,58900,17600,18600,6210.71
+WED0215,2019-03-22,2019,3,March,Summer,Friday,Goa,Vasco da Gama,Hotel,Buddhist,Fusion,Vegetarian,592,1,3869100,1525100,1725200,442000,269200,-92400,6535.64
+WED0216,2019-08-19,2019,8,August,Monsoon,Monday,Tamil Nadu,Madurai,Heritage Palace,Buddhist,Fusion,Both,136,3,728600,251800,261700,116000,39600,59500,5357.35
+WED0217,2018-04-09,2018,4,April,Summer,Monday,Karnataka,Bangalore,Beach Venue,Christian,Fusion,Both,384,1,1222300,319300,403900,217600,111100,170400,3183.07
+WED0218,2020-03-23,2020,3,March,Summer,Monday,Karnataka,Mysore,Hotel,Christian,Destination Wedding,Both,416,1,2018200,567400,698800,255300,117900,378800,4851.44
+WED0219,2022-11-26,2022,11,November,Winter,Saturday,Telangana,Warangal,Banquet Hall,Buddhist,Court Marriage,Vegetarian,385,2,547800,195400,243900,76500,29300,2700,1422.86
+WED0220,2015-05-08,2015,5,May,Summer,Friday,Haryana,Faridabad,Resort,Sikh,Destination Wedding,Vegetarian,596,2,3412500,884700,1423500,417100,218000,469200,5725.67
+WED0221,2022-03-25,2022,3,March,Summer,Friday,Telangana,Nizamabad,Outdoor Garden,Hindu,Court Marriage,Vegetarian,107,4,174500,60500,73500,19100,19100,2300,1630.84
+WED0222,2020-03-03,2020,3,March,Summer,Tuesday,Delhi,New Delhi,Beach Venue,Hindu,Modern,Both,589,3,2961000,1143700,1010400,428200,178900,199800,5027.16
+WED0223,2022-04-05,2022,4,April,Summer,Tuesday,Punjab,Amritsar,Beach Venue,Christian,Destination Wedding,Both,600,4,1654400,463100,715900,252400,155800,67200,2757.33
+WED0224,2019-04-16,2019,4,April,Summer,Tuesday,Goa,Panaji,Heritage Palace,Buddhist,Fusion,Both,546,4,2695100,783100,819100,430400,140300,522200,4936.08
+WED0225,2020-04-16,2020,4,April,Summer,Thursday,Rajasthan,Jaipur,Resort,Jain,Fusion,Vegetarian,174,3,527900,194600,216700,93100,61400,-37900,3033.91
+WED0226,2018-12-24,2018,12,December,Winter,Monday,Goa,Margao,Resort,Muslim,Modern,Both,375,3,4138500,1052100,1676400,806000,370200,233800,11036.0
+WED0227,2021-01-29,2021,1,January,Winter,Friday,Tamil Nadu,Coimbatore,Heritage Palace,Christian,Modern,Vegetarian,142,4,253200,64100,94100,33700,23500,37800,1783.1
+WED0228,2016-12-27,2016,12,December,Winter,Tuesday,Gujarat,Vadodara,Banquet Hall,Christian,Traditional,Vegetarian,650,1,2443800,662900,773800,373000,184600,449500,3759.69
+WED0229,2019-06-09,2019,6,June,Monsoon,Sunday,Madhya Pradesh,Jabalpur,Temple Complex,Jain,Traditional,Non-Vegetarian,380,3,521800,142800,230800,93500,61200,-6500,1373.16
+WED0230,2021-04-20,2021,4,April,Summer,Tuesday,Karnataka,Mangalore,Temple Complex,Buddhist,Court Marriage,Vegetarian,731,3,2393000,661200,828000,404100,141000,358700,3273.6
+WED0231,2019-05-23,2019,5,May,Summer,Thursday,Madhya Pradesh,Jabalpur,Farmhouse,Jain,Traditional,Both,375,1,1750600,691700,583200,274100,202300,-700,4668.27
+WED0232,2017-09-01,2017,9,September,Monsoon,Friday,Madhya Pradesh,Bhopal,Farmhouse,Christian,Fusion,Both,140,2,595100,208600,243600,79500,30200,33200,4250.71
+WED0233,2018-12-06,2018,12,December,Winter,Thursday,Madhya Pradesh,Bhopal,Banquet Hall,Christian,Traditional,Vegetarian,445,2,1175000,367700,381800,166100,131300,128100,2640.45
+WED0234,2020-05-17,2020,5,May,Summer,Sunday,West Bengal,Kolkata,Farmhouse,Jain,Modern,Non-Vegetarian,125,2,519600,132500,157400,65500,29800,134400,4156.8
+WED0235,2016-10-21,2016,10,October,Autumn,Friday,Andhra Pradesh,Vijayawada,Hotel,Buddhist,Traditional,Non-Vegetarian,658,3,3249300,1247700,1318200,465100,311100,-92800,4938.15
+WED0236,2015-08-08,2015,8,August,Monsoon,Saturday,West Bengal,Kolkata,Resort,Hindu,Fusion,Vegetarian,646,3,4483700,1299300,1534400,554900,239800,855300,6940.71
+WED0237,2016-09-21,2016,9,September,Monsoon,Wednesday,Haryana,Gurugram,Banquet Hall,Hindu,Fusion,Non-Vegetarian,169,2,605100,205800,199700,62100,37500,100000,3580.47
+WED0238,2016-04-18,2016,4,April,Summer,Monday,Delhi,Noida,Heritage Palace,Christian,Destination Wedding,Non-Vegetarian,726,2,3197900,977400,1142300,379500,169900,528800,4404.82
+WED0239,2018-01-05,2018,1,January,Winter,Friday,Rajasthan,Jaipur,Farmhouse,Jain,Traditional,Both,820,1,2957100,1097800,1070800,519400,194900,74200,3606.22
+WED0240,2019-09-11,2019,9,September,Monsoon,Wednesday,West Bengal,Durgapur,Resort,Jain,Destination Wedding,Non-Vegetarian,356,3,778300,278000,292100,147900,82500,-22200,2186.24
+WED0241,2016-05-07,2016,5,May,Summer,Saturday,Punjab,Amritsar,Farmhouse,Sikh,Modern,Vegetarian,336,2,1663500,524500,747900,270700,180300,-59900,4950.89
+WED0242,2015-10-02,2015,10,October,Autumn,Friday,Andhra Pradesh,Tirupati,Beach Venue,Hindu,Destination Wedding,Both,552,1,3197400,805300,1295100,507600,334800,254600,5792.39
+WED0243,2021-05-09,2021,5,May,Summer,Sunday,Karnataka,Bangalore,Hotel,Jain,Court Marriage,Vegetarian,626,2,2550400,938200,1097000,479500,284200,-248500,4074.12
+WED0244,2021-06-01,2021,6,June,Monsoon,Tuesday,Telangana,Warangal,Banquet Hall,Jain,Destination Wedding,Vegetarian,332,4,827500,283600,332800,116000,64300,30800,2492.47
+WED0245,2015-07-21,2015,7,July,Monsoon,Tuesday,Madhya Pradesh,Bhopal,Outdoor Garden,Buddhist,Destination Wedding,Non-Vegetarian,70,3,155300,57300,53800,28600,17100,-1500,2218.57
+WED0246,2016-07-04,2016,7,July,Monsoon,Monday,Haryana,Faridabad,Temple Complex,Christian,Destination Wedding,Non-Vegetarian,796,3,2030200,704100,666300,245900,218600,195300,2550.5
+WED0247,2019-03-12,2019,3,March,Summer,Tuesday,Goa,Vasco da Gama,Farmhouse,Hindu,Court Marriage,Vegetarian,509,2,1820700,598400,701500,213700,202600,104500,3577.01
+WED0248,2015-05-16,2015,5,May,Summer,Saturday,Maharashtra,Mumbai,Temple Complex,Sikh,Traditional,Both,306,3,1761300,608200,561100,181500,134000,276500,5755.88
+WED0249,2021-07-31,2021,7,July,Monsoon,Saturday,Karnataka,Mysore,Temple Complex,Jain,Fusion,Vegetarian,314,3,1238900,437700,424600,171800,76100,128700,3945.54
+WED0250,2022-04-05,2022,4,April,Summer,Tuesday,Tamil Nadu,Chennai,Outdoor Garden,Muslim,Modern,Both,469,1,1386300,526400,617000,233200,115300,-105600,2955.86
+WED0251,2023-12-25,2023,12,December,Winter,Monday,Karnataka,Mangalore,Outdoor Garden,Hindu,Modern,Both,501,2,1893500,551600,822400,350600,155500,13400,3779.44
+WED0252,2020-11-02,2020,11,November,Winter,Monday,Rajasthan,Jodhpur,Hotel,Jain,Destination Wedding,Vegetarian,744,3,3615300,1359000,1389100,576200,252300,38700,4859.27
+WED0253,2018-10-09,2018,10,October,Autumn,Tuesday,Uttar Pradesh,Lucknow,Outdoor Garden,Christian,Fusion,Non-Vegetarian,895,4,4070400,1200000,1312700,718600,459900,379200,4547.93
+WED0254,2019-07-14,2019,7,July,Monsoon,Sunday,Goa,Vasco da Gama,Farmhouse,Buddhist,Fusion,Both,76,3,404800,117000,146900,56200,21200,63500,5326.32
+WED0255,2018-11-06,2018,11,November,Winter,Tuesday,Punjab,Amritsar,Heritage Palace,Buddhist,Modern,Both,501,2,4116300,1570300,1346700,451800,242700,504800,8216.17
+WED0256,2023-07-22,2023,7,July,Monsoon,Saturday,Goa,Vasco da Gama,Hotel,Muslim,Fusion,Vegetarian,413,2,1049000,328400,454200,143900,95400,27100,2539.95
+WED0257,2015-08-08,2015,8,August,Monsoon,Saturday,Delhi,Noida,Hotel,Buddhist,Court Marriage,Non-Vegetarian,249,1,1055200,324200,363800,111200,115900,140100,4237.75
+WED0258,2019-08-04,2019,8,August,Monsoon,Sunday,Tamil Nadu,Coimbatore,Farmhouse,Jain,Destination Wedding,Non-Vegetarian,782,1,1218000,319300,426200,242000,87600,142900,1557.54
+WED0259,2017-05-07,2017,5,May,Summer,Sunday,Uttar Pradesh,Agra,Farmhouse,Muslim,Court Marriage,Non-Vegetarian,157,2,411600,129400,150000,60800,20700,50700,2621.66
+WED0260,2015-02-27,2015,2,February,Winter,Friday,Madhya Pradesh,Indore,Resort,Christian,Court Marriage,Vegetarian,742,2,1099800,312300,474600,144300,62900,105700,1482.21
+WED0261,2015-09-25,2015,9,September,Monsoon,Friday,Rajasthan,Jaipur,Outdoor Garden,Hindu,Fusion,Non-Vegetarian,1251,3,3279400,1157700,1049600,654600,276500,141000,2621.42
+WED0262,2015-03-20,2015,3,March,Summer,Friday,Karnataka,Mysore,Farmhouse,Muslim,Modern,Vegetarian,72,4,235900,65000,83700,38900,12400,35900,3276.39
+WED0263,2021-12-27,2021,12,December,Winter,Monday,Rajasthan,Jodhpur,Banquet Hall,Hindu,Court Marriage,Both,239,1,883600,276100,315500,136700,73500,81800,3697.07
+WED0264,2022-01-25,2022,1,January,Winter,Tuesday,Madhya Pradesh,Jabalpur,Beach Venue,Hindu,Fusion,Both,208,1,693500,187600,294500,76600,69600,65200,3334.13
+WED0265,2020-07-31,2020,7,July,Monsoon,Friday,Delhi,New Delhi,Resort,Muslim,Court Marriage,Non-Vegetarian,585,2,5864500,1607200,2241500,1120300,575700,319800,10024.79
+WED0266,2015-02-22,2015,2,February,Winter,Sunday,Tamil Nadu,Chennai,Hotel,Buddhist,Traditional,Both,735,4,2113300,829300,881100,227200,212700,-37000,2875.24
+WED0267,2020-02-14,2020,2,February,Winter,Friday,Telangana,Hyderabad,Heritage Palace,Christian,Fusion,Vegetarian,152,1,1225000,462900,433700,205400,97800,25200,8059.21
+WED0268,2015-02-09,2015,2,February,Winter,Monday,Haryana,Faridabad,Temple Complex,Muslim,Modern,Non-Vegetarian,498,1,2396100,695500,982300,328900,177300,212100,4811.45
+WED0269,2018-01-18,2018,1,January,Winter,Thursday,West Bengal,Howrah,Beach Venue,Sikh,Destination Wedding,Both,251,4,1253500,490600,406000,177500,114500,64900,4994.02
+WED0270,2017-01-12,2017,1,January,Winter,Thursday,Telangana,Warangal,Temple Complex,Jain,Destination Wedding,Both,79,2,349400,133500,142900,66100,29300,-22400,4422.78
+WED0271,2019-12-11,2019,12,December,Winter,Wednesday,Andhra Pradesh,Vijayawada,Outdoor Garden,Hindu,Traditional,Both,409,5,1818800,597900,748500,313500,119500,39400,4446.94
+WED0272,2020-10-27,2020,10,October,Autumn,Tuesday,Haryana,Gurugram,Hotel,Jain,Court Marriage,Non-Vegetarian,727,4,2800400,902500,1118900,459700,169200,150100,3851.99
+WED0273,2015-08-12,2015,8,August,Monsoon,Wednesday,Andhra Pradesh,Tirupati,Heritage Palace,Hindu,Modern,Non-Vegetarian,247,2,1039300,411100,319600,127100,98800,82700,4207.69
+WED0274,2020-02-24,2020,2,February,Winter,Monday,Tamil Nadu,Chennai,Heritage Palace,Sikh,Court Marriage,Vegetarian,716,1,1532400,533300,483300,216400,136400,163000,2140.22
+WED0275,2021-12-10,2021,12,December,Winter,Friday,Delhi,Gurgaon,Resort,Buddhist,Fusion,Both,737,3,4458400,1660700,1902200,593800,462400,-160700,6049.39
+WED0276,2019-01-28,2019,1,January,Winter,Monday,Madhya Pradesh,Jabalpur,Hotel,Buddhist,Destination Wedding,Vegetarian,724,2,1253500,377600,532100,246200,88300,9300,1731.35
+WED0277,2015-07-07,2015,7,July,Monsoon,Tuesday,Madhya Pradesh,Bhopal,Farmhouse,Muslim,Destination Wedding,Both,788,2,1984700,571900,653700,222400,217600,319100,2518.65
+WED0278,2023-01-14,2023,1,January,Winter,Saturday,Haryana,Faridabad,Beach Venue,Christian,Traditional,Vegetarian,698,1,5159600,1887500,1896500,855700,603300,-83400,7391.98
+WED0279,2020-12-12,2020,12,December,Winter,Saturday,Uttar Pradesh,Lucknow,Beach Venue,Buddhist,Traditional,Both,698,3,5517400,1951900,1798900,1001500,315900,449200,7904.58
+WED0280,2020-08-26,2020,8,August,Monsoon,Wednesday,Punjab,Ludhiana,Resort,Sikh,Destination Wedding,Non-Vegetarian,877,3,3301700,1029800,1337200,577300,234200,123200,3764.77
+WED0281,2022-12-25,2022,12,December,Winter,Sunday,Haryana,Gurugram,Resort,Buddhist,Court Marriage,Vegetarian,264,5,1358000,409800,544400,269100,129700,5000,5143.94
+WED0282,2022-10-14,2022,10,October,Autumn,Friday,Kerala,Kozhikode,Hotel,Buddhist,Fusion,Non-Vegetarian,625,4,1761000,591000,704500,249600,180200,35700,2817.6
+WED0283,2015-02-22,2015,2,February,Winter,Sunday,Rajasthan,Udaipur,Banquet Hall,Jain,Traditional,Non-Vegetarian,219,1,227300,65900,95000,45100,22200,-900,1037.9
+WED0284,2023-10-18,2023,10,October,Autumn,Wednesday,Maharashtra,Nagpur,Banquet Hall,Christian,Modern,Non-Vegetarian,513,2,921800,332700,396100,160600,82300,-49900,1796.88
+WED0285,2018-03-24,2018,3,March,Summer,Saturday,Goa,Vasco da Gama,Beach Venue,Buddhist,Traditional,Non-Vegetarian,476,3,5884300,1958400,1776700,736300,549800,863100,12361.97
+WED0286,2017-07-12,2017,7,July,Monsoon,Wednesday,Haryana,Gurugram,Resort,Buddhist,Fusion,Both,248,2,719000,253400,235900,84400,61800,83500,2899.19
+WED0287,2021-03-29,2021,3,March,Summer,Monday,West Bengal,Howrah,Farmhouse,Christian,Modern,Both,311,3,256200,82000,112900,26600,29500,5200,823.79
+WED0288,2021-11-26,2021,11,November,Winter,Friday,Goa,Vasco da Gama,Heritage Palace,Buddhist,Fusion,Both,613,2,3382400,957200,1108000,361300,288700,667200,5517.78
+WED0289,2016-01-12,2016,1,January,Winter,Tuesday,Kerala,Thiruvananthapuram,Resort,Christian,Modern,Both,389,3,1282800,503600,503800,189200,114500,-28300,3297.69
+WED0290,2016-04-14,2016,4,April,Summer,Thursday,Telangana,Hyderabad,Heritage Palace,Buddhist,Fusion,Vegetarian,707,5,4142600,1631500,1666900,547200,472700,-175700,5859.41
+WED0291,2021-01-21,2021,1,January,Winter,Thursday,West Bengal,Howrah,Banquet Hall,Buddhist,Fusion,Both,433,2,1281700,418200,478100,166200,122500,96700,2960.05
+WED0292,2016-11-16,2016,11,November,Winter,Wednesday,Delhi,New Delhi,Banquet Hall,Jain,Court Marriage,Both,117,4,273900,77200,110300,50300,17600,18500,2341.03
+WED0293,2023-09-11,2023,9,September,Monsoon,Monday,Andhra Pradesh,Tirupati,Farmhouse,Sikh,Traditional,Vegetarian,721,4,691500,180500,225900,86600,38000,160500,959.08
+WED0294,2019-07-28,2019,7,July,Monsoon,Sunday,Andhra Pradesh,Vijayawada,Beach Venue,Sikh,Destination Wedding,Non-Vegetarian,412,3,2502700,866500,982900,439500,227700,-13900,6074.51
+WED0295,2020-08-21,2020,8,August,Monsoon,Friday,Delhi,Noida,Outdoor Garden,Hindu,Fusion,Both,167,3,1030000,384500,313800,119100,67400,145200,6167.66
+WED0296,2018-04-23,2018,4,April,Summer,Monday,Goa,Vasco da Gama,Outdoor Garden,Buddhist,Modern,Both,796,3,4168700,1049100,1797600,475800,220600,625600,5237.06
+WED0297,2021-02-20,2021,2,February,Winter,Saturday,West Bengal,Durgapur,Resort,Hindu,Fusion,Both,981,1,4354100,1423300,1411400,531500,472100,515800,4438.43
+WED0298,2023-12-20,2023,12,December,Winter,Wednesday,Karnataka,Mangalore,Heritage Palace,Jain,Traditional,Both,612,2,1199500,345000,395400,189600,139900,129600,1959.97
+WED0299,2017-08-18,2017,8,August,Monsoon,Friday,Telangana,Nizamabad,Hotel,Hindu,Fusion,Vegetarian,485,4,1056800,368700,427000,121800,94800,44500,2178.97
+WED0300,2015-01-20,2015,1,January,Winter,Tuesday,West Bengal,Kolkata,Resort,Christian,Modern,Both,706,2,3508000,947700,1438100,658800,289100,174300,4968.84
+WED0301,2021-03-09,2021,3,March,Summer,Tuesday,Rajasthan,Udaipur,Hotel,Hindu,Modern,Non-Vegetarian,320,3,1241900,427200,508100,235000,136000,-64400,3880.94
+WED0302,2021-06-29,2021,6,June,Monsoon,Tuesday,Haryana,Ambala,Resort,Sikh,Court Marriage,Vegetarian,739,3,5647300,1965700,1820100,786400,634800,440300,7641.81
+WED0303,2016-07-02,2016,7,July,Monsoon,Saturday,Haryana,Gurugram,Hotel,Sikh,Court Marriage,Non-Vegetarian,548,2,1963600,740700,826600,316900,121000,-41600,3583.21
+WED0304,2017-01-03,2017,1,January,Winter,Tuesday,Uttar Pradesh,Lucknow,Farmhouse,Jain,Court Marriage,Both,956,1,2205400,623700,822900,234400,167300,357100,2306.9
+WED0305,2023-11-16,2023,11,November,Winter,Thursday,Tamil Nadu,Madurai,Heritage Palace,Christian,Destination Wedding,Non-Vegetarian,97,3,164600,43700,73300,26900,11400,9300,1696.91
+WED0306,2021-05-24,2021,5,May,Summer,Monday,Punjab,Chandigarh,Beach Venue,Muslim,Destination Wedding,Non-Vegetarian,801,4,5735200,1757500,2501000,869700,428400,178600,7160.05
+WED0307,2021-10-10,2021,10,October,Autumn,Sunday,Uttar Pradesh,Agra,Farmhouse,Hindu,Court Marriage,Non-Vegetarian,313,3,619600,168900,200500,99300,66400,84500,1979.55
+WED0308,2023-01-29,2023,1,January,Winter,Sunday,West Bengal,Howrah,Heritage Palace,Hindu,Destination Wedding,Non-Vegetarian,354,2,1977500,566700,631200,314900,117500,347200,5586.16
+WED0309,2016-08-24,2016,8,August,Monsoon,Wednesday,Andhra Pradesh,Tirupati,Outdoor Garden,Hindu,Modern,Vegetarian,858,2,2846200,952200,861800,489400,274200,268600,3317.25
+WED0310,2020-01-14,2020,1,January,Winter,Tuesday,Delhi,New Delhi,Heritage Palace,Jain,Destination Wedding,Vegetarian,274,3,2907400,1084700,951500,482500,199200,189500,10610.95
+WED0311,2021-09-09,2021,9,September,Monsoon,Thursday,Gujarat,Surat,Resort,Jain,Traditional,Non-Vegetarian,444,3,789300,259200,344500,132900,85100,-32400,1777.7
+WED0312,2021-11-23,2021,11,November,Winter,Tuesday,Karnataka,Mysore,Hotel,Jain,Traditional,Vegetarian,543,3,1938200,746800,738200,194100,224100,35000,3569.43
+WED0313,2019-09-20,2019,9,September,Monsoon,Friday,West Bengal,Durgapur,Beach Venue,Christian,Traditional,Vegetarian,543,1,3502000,1184900,1440100,616900,345900,-85800,6449.36
+WED0314,2020-05-08,2020,5,May,Summer,Friday,Karnataka,Mysore,Outdoor Garden,Muslim,Traditional,Both,606,1,1524900,424500,619700,272900,137900,69900,2516.34
+WED0315,2022-05-05,2022,5,May,Summer,Thursday,Maharashtra,Pune,Beach Venue,Muslim,Fusion,Non-Vegetarian,159,3,516700,195400,187800,70600,35800,27100,3249.69
+WED0316,2019-08-20,2019,8,August,Monsoon,Tuesday,Goa,Panaji,Heritage Palace,Jain,Court Marriage,Vegetarian,429,4,3312000,1115000,1378200,463100,197600,158100,7720.28
+WED0317,2017-07-30,2017,7,July,Monsoon,Sunday,Delhi,Gurgaon,Hotel,Sikh,Modern,Vegetarian,718,1,2177400,772000,884100,252700,255900,12700,3032.59
+WED0318,2020-04-15,2020,4,April,Summer,Wednesday,Delhi,New Delhi,Hotel,Jain,Destination Wedding,Vegetarian,319,2,676100,172900,241800,134200,62900,64300,2119.44
+WED0319,2015-08-24,2015,8,August,Monsoon,Monday,Madhya Pradesh,Jabalpur,Heritage Palace,Muslim,Destination Wedding,Vegetarian,256,3,2184400,715900,719100,389700,187300,172400,8532.81
+WED0320,2022-07-23,2022,7,July,Monsoon,Saturday,Punjab,Amritsar,Resort,Hindu,Fusion,Both,82,3,253700,88900,91500,30500,13000,29800,3093.9
+WED0321,2021-03-01,2021,3,March,Summer,Monday,Andhra Pradesh,Visakhapatnam,Temple Complex,Christian,Court Marriage,Non-Vegetarian,333,1,582900,229900,214600,81800,29300,27300,1750.45
+WED0322,2021-04-07,2021,4,April,Summer,Wednesday,Kerala,Kochi,Outdoor Garden,Hindu,Court Marriage,Non-Vegetarian,240,5,1156400,441100,488000,182100,114000,-68800,4818.33
+WED0323,2023-08-20,2023,8,August,Monsoon,Sunday,Punjab,Ludhiana,Heritage Palace,Muslim,Fusion,Both,666,3,4820500,1391500,1722900,862200,315400,528500,7237.99
+WED0324,2019-08-17,2019,8,August,Monsoon,Saturday,Goa,Margao,Banquet Hall,Christian,Court Marriage,Both,319,2,721800,253400,305400,77700,83100,2200,2262.7
+WED0325,2021-06-07,2021,6,June,Monsoon,Monday,Gujarat,Ahmedabad,Resort,Christian,Modern,Non-Vegetarian,254,2,666800,193200,223000,122400,72400,55800,2625.2
+WED0326,2016-05-06,2016,5,May,Summer,Friday,Goa,Panaji,Banquet Hall,Hindu,Destination Wedding,Both,133,1,406200,156300,175500,64000,28100,-17700,3054.14
+WED0327,2018-02-21,2018,2,February,Winter,Wednesday,Goa,Vasco da Gama,Farmhouse,Sikh,Modern,Vegetarian,834,5,3191200,1038300,1145800,538100,198600,270400,3826.38
+WED0328,2020-02-28,2020,2,February,Winter,Friday,Madhya Pradesh,Jabalpur,Banquet Hall,Christian,Traditional,Both,265,2,634300,168200,224700,118100,40000,83300,2393.58
+WED0329,2021-11-16,2021,11,November,Winter,Tuesday,Rajasthan,Udaipur,Farmhouse,Christian,Fusion,Non-Vegetarian,552,1,2066100,631900,884600,264400,129300,155900,3742.93
+WED0330,2017-07-25,2017,7,July,Monsoon,Tuesday,Punjab,Chandigarh,Resort,Hindu,Fusion,Both,807,4,6100000,1957800,1838900,867100,362400,1073800,7558.86
+WED0331,2020-12-27,2020,12,December,Winter,Sunday,Telangana,Nizamabad,Heritage Palace,Buddhist,Fusion,Non-Vegetarian,306,2,1641900,508600,662600,174000,175600,121100,5365.69
+WED0332,2020-01-17,2020,1,January,Winter,Friday,Telangana,Hyderabad,Outdoor Garden,Buddhist,Fusion,Non-Vegetarian,418,4,1318200,513800,446400,134400,77100,146500,3153.59
+WED0333,2021-06-20,2021,6,June,Monsoon,Sunday,Punjab,Amritsar,Farmhouse,Jain,Court Marriage,Non-Vegetarian,481,2,1416000,518600,519700,152700,131600,93400,2943.87
+WED0334,2022-03-08,2022,3,March,Summer,Tuesday,Karnataka,Bangalore,Beach Venue,Christian,Destination Wedding,Vegetarian,131,2,283100,84200,97300,35900,26900,38800,2161.07
+WED0335,2023-05-22,2023,5,May,Summer,Monday,Uttar Pradesh,Agra,Heritage Palace,Jain,Court Marriage,Non-Vegetarian,251,1,407400,142300,179700,69300,22700,-6600,1623.11
+WED0336,2015-09-19,2015,9,September,Monsoon,Saturday,Delhi,New Delhi,Banquet Hall,Sikh,Court Marriage,Vegetarian,597,2,3662800,1255300,1145200,707500,283100,271700,6135.34
+WED0337,2019-12-21,2019,12,December,Winter,Saturday,Madhya Pradesh,Indore,Farmhouse,Buddhist,Modern,Both,224,5,206100,72000,88400,27300,17200,1200,920.09
+WED0338,2021-02-24,2021,2,February,Winter,Wednesday,Kerala,Thiruvananthapuram,Farmhouse,Sikh,Modern,Both,847,4,3341800,1275200,1220600,548000,292000,6000,3945.45
+WED0339,2017-07-19,2017,7,July,Monsoon,Wednesday,Uttar Pradesh,Varanasi,Outdoor Garden,Hindu,Destination Wedding,Non-Vegetarian,659,1,527500,196400,225300,70900,43700,-8800,800.46
+WED0340,2023-06-22,2023,6,June,Monsoon,Thursday,Andhra Pradesh,Vijayawada,Banquet Hall,Sikh,Fusion,Non-Vegetarian,467,2,1936400,643300,635700,364500,156100,136800,4146.47
+WED0341,2022-03-30,2022,3,March,Summer,Wednesday,Madhya Pradesh,Jabalpur,Resort,Sikh,Destination Wedding,Non-Vegetarian,166,3,550200,212600,231700,92700,38500,-25300,3314.46
+WED0342,2019-08-19,2019,8,August,Monsoon,Monday,Goa,Margao,Farmhouse,Muslim,Traditional,Vegetarian,346,1,584300,185800,236700,87200,42300,32300,1688.73
+WED0343,2017-01-31,2017,1,January,Winter,Tuesday,Kerala,Kochi,Outdoor Garden,Hindu,Fusion,Vegetarian,997,3,832000,219300,251400,101300,66100,193900,834.5
+WED0344,2020-03-14,2020,3,March,Summer,Saturday,Uttar Pradesh,Agra,Temple Complex,Buddhist,Traditional,Vegetarian,221,4,896800,233800,332300,106900,97700,126100,4057.92
+WED0345,2016-05-14,2016,5,May,Summer,Saturday,Haryana,Faridabad,Beach Venue,Buddhist,Modern,Non-Vegetarian,303,2,1563100,498800,649700,237800,185600,-8800,5158.75
+WED0346,2018-08-16,2018,8,August,Monsoon,Thursday,Telangana,Warangal,Hotel,Muslim,Traditional,Non-Vegetarian,542,1,1887100,528000,817400,351700,123100,66900,3481.73
+WED0347,2018-08-22,2018,8,August,Monsoon,Wednesday,Telangana,Warangal,Outdoor Garden,Hindu,Modern,Both,216,1,393300,155500,152300,66500,38600,-19600,1820.83
+WED0348,2017-10-15,2017,10,October,Autumn,Sunday,Goa,Panaji,Hotel,Muslim,Destination Wedding,Both,683,2,2262000,823200,699000,306600,137500,295700,3311.86
+WED0349,2020-06-21,2020,6,June,Monsoon,Sunday,Delhi,New Delhi,Temple Complex,Muslim,Fusion,Non-Vegetarian,800,2,1812400,550500,580300,344100,152200,185300,2265.5
+WED0350,2022-10-26,2022,10,October,Autumn,Wednesday,Rajasthan,Jodhpur,Farmhouse,Sikh,Modern,Both,595,2,2644300,898500,1134600,306800,230500,73900,4444.2
+WED0351,2021-01-27,2021,1,January,Winter,Wednesday,Haryana,Gurugram,Banquet Hall,Christian,Destination Wedding,Both,568,2,1358600,377500,411400,252300,141700,175700,2391.9
+WED0352,2022-05-20,2022,5,May,Summer,Friday,Madhya Pradesh,Bhopal,Resort,Jain,Destination Wedding,Both,749,2,3649200,1247900,1271300,598800,210700,320500,4872.1
+WED0353,2016-06-15,2016,6,June,Monsoon,Wednesday,Delhi,New Delhi,Resort,Muslim,Traditional,Vegetarian,547,1,1616300,498300,603700,262500,147600,104200,2954.84
+WED0354,2023-01-19,2023,1,January,Winter,Thursday,Tamil Nadu,Madurai,Resort,Hindu,Traditional,Both,813,4,5683100,1965400,2012600,990800,638400,75900,6990.28
+WED0355,2015-08-27,2015,8,August,Monsoon,Thursday,Goa,Vasco da Gama,Banquet Hall,Jain,Fusion,Both,122,2,642500,181400,242800,70800,42500,105000,5266.39
+WED0356,2022-05-14,2022,5,May,Summer,Saturday,Tamil Nadu,Madurai,Farmhouse,Muslim,Court Marriage,Both,621,3,1579700,419900,625200,214500,129700,190400,2543.8
+WED0357,2016-11-14,2016,11,November,Winter,Monday,Andhra Pradesh,Visakhapatnam,Beach Venue,Muslim,Court Marriage,Both,395,5,2354700,800600,1036100,448000,208400,-138400,5961.27
+WED0358,2019-08-16,2019,8,August,Monsoon,Friday,Haryana,Gurugram,Temple Complex,Buddhist,Destination Wedding,Both,296,5,936900,264300,388700,180500,63500,39900,3165.2
+WED0359,2015-01-01,2015,1,January,Winter,Thursday,Uttar Pradesh,Agra,Outdoor Garden,Buddhist,Traditional,Both,79,1,392800,116000,135500,48000,43200,50100,4972.15
+WED0360,2018-02-04,2018,2,February,Winter,Sunday,Haryana,Ambala,Farmhouse,Jain,Court Marriage,Vegetarian,88,2,240600,65800,81700,45500,16200,31400,2734.09
+WED0361,2021-05-25,2021,5,May,Summer,Tuesday,Rajasthan,Jaipur,Resort,Sikh,Court Marriage,Both,225,2,644900,227900,249200,123000,59100,-14300,2866.22
+WED0362,2019-04-12,2019,4,April,Summer,Friday,Madhya Pradesh,Jabalpur,Temple Complex,Hindu,Traditional,Non-Vegetarian,625,1,2778100,1057000,927900,459200,256000,78000,4444.96
+WED0363,2019-04-16,2019,4,April,Summer,Tuesday,Goa,Vasco da Gama,Banquet Hall,Hindu,Fusion,Non-Vegetarian,798,3,2443500,667000,980000,488100,288300,20100,3062.03
+WED0364,2016-01-04,2016,1,January,Winter,Monday,Punjab,Chandigarh,Outdoor Garden,Muslim,Destination Wedding,Non-Vegetarian,226,2,259200,87000,79700,36300,14500,41700,1146.9
+WED0365,2016-06-18,2016,6,June,Monsoon,Saturday,Goa,Vasco da Gama,Resort,Muslim,Destination Wedding,Non-Vegetarian,454,2,3198300,1152500,1077600,342700,333800,291700,7044.71
+WED0366,2016-01-02,2016,1,January,Winter,Saturday,Andhra Pradesh,Tirupati,Beach Venue,Hindu,Destination Wedding,Non-Vegetarian,477,4,1885100,688900,613400,254400,202700,125700,3951.99
+WED0367,2019-12-10,2019,12,December,Winter,Tuesday,Punjab,Amritsar,Resort,Hindu,Modern,Both,625,2,1318300,377600,518300,151300,142700,128400,2109.28
+WED0368,2016-03-31,2016,3,March,Summer,Thursday,Gujarat,Vadodara,Heritage Palace,Christian,Destination Wedding,Vegetarian,389,3,1094300,307000,414200,137700,91700,143700,2813.11
+WED0369,2022-11-02,2022,11,November,Winter,Wednesday,Karnataka,Mangalore,Beach Venue,Buddhist,Traditional,Both,729,2,3247700,841200,1072100,551000,224100,559300,4455.01
+WED0370,2019-05-11,2019,5,May,Summer,Saturday,Maharashtra,Mumbai,Temple Complex,Buddhist,Fusion,Vegetarian,69,4,205100,63200,91700,30900,20400,-1100,2972.46
+WED0371,2020-12-17,2020,12,December,Winter,Thursday,Uttar Pradesh,Varanasi,Resort,Hindu,Modern,Both,851,3,1601000,473500,598000,279300,82100,168100,1881.32
+WED0372,2018-05-23,2018,5,May,Summer,Wednesday,Gujarat,Vadodara,Outdoor Garden,Muslim,Court Marriage,Vegetarian,690,5,1298800,400100,584500,258500,150800,-95100,1882.32
+WED0373,2018-10-31,2018,10,October,Autumn,Wednesday,Tamil Nadu,Chennai,Hotel,Sikh,Modern,Both,576,2,2101000,800300,846700,297800,189300,-33100,3647.57
+WED0374,2018-09-10,2018,9,September,Monsoon,Monday,Rajasthan,Jodhpur,Farmhouse,Sikh,Court Marriage,Vegetarian,1001,1,4164600,1580000,1442400,710100,360900,71200,4160.44
+WED0375,2022-05-11,2022,5,May,Summer,Wednesday,Andhra Pradesh,Visakhapatnam,Temple Complex,Jain,Modern,Vegetarian,620,1,1883800,674200,617200,346500,113400,132500,3038.39
+WED0376,2019-08-12,2019,8,August,Monsoon,Monday,Gujarat,Surat,Outdoor Garden,Christian,Destination Wedding,Vegetarian,242,3,302100,83900,125200,48700,20700,23600,1248.35
+WED0377,2017-08-09,2017,8,August,Monsoon,Wednesday,Tamil Nadu,Madurai,Temple Complex,Muslim,Traditional,Vegetarian,754,1,3072800,830000,1311800,451300,293400,186300,4075.33
+WED0378,2020-04-24,2020,4,April,Summer,Friday,West Bengal,Howrah,Resort,Muslim,Modern,Vegetarian,83,2,413100,160600,182800,50500,40100,-20900,4977.11
+WED0379,2016-12-26,2016,12,December,Winter,Monday,Tamil Nadu,Chennai,Heritage Palace,Sikh,Court Marriage,Both,552,2,3997200,1464700,1563700,729200,401400,-161800,7241.3
+WED0380,2021-08-29,2021,8,August,Monsoon,Sunday,Madhya Pradesh,Jabalpur,Banquet Hall,Jain,Court Marriage,Both,161,2,434200,162400,133000,86700,37500,14600,2696.89
+WED0381,2021-04-03,2021,4,April,Summer,Saturday,Madhya Pradesh,Bhopal,Banquet Hall,Sikh,Court Marriage,Vegetarian,443,4,1999900,732100,685700,233300,141200,207600,4514.45
+WED0382,2016-08-05,2016,8,August,Monsoon,Friday,Madhya Pradesh,Jabalpur,Hotel,Sikh,Destination Wedding,Both,643,2,2617400,1022600,1058500,297200,206600,32500,4070.61
+WED0383,2021-08-14,2021,8,August,Monsoon,Saturday,Karnataka,Mysore,Heritage Palace,Buddhist,Modern,Vegetarian,306,3,1159900,413800,376500,201000,65400,103200,3790.52
+WED0384,2015-12-16,2015,12,December,Winter,Wednesday,Telangana,Warangal,Farmhouse,Jain,Destination Wedding,Non-Vegetarian,613,1,1470300,537000,642300,230200,141400,-80600,2398.53
+WED0385,2017-01-02,2017,1,January,Winter,Monday,Haryana,Faridabad,Beach Venue,Buddhist,Traditional,Non-Vegetarian,366,1,2791700,818900,913200,530000,327300,202300,7627.6
+WED0386,2015-02-20,2015,2,February,Winter,Friday,Goa,Margao,Heritage Palace,Sikh,Destination Wedding,Both,73,4,425600,135400,155900,68100,21500,44700,5830.14
+WED0387,2022-01-18,2022,1,January,Winter,Tuesday,Rajasthan,Jodhpur,Banquet Hall,Jain,Modern,Vegetarian,223,2,505300,137300,154000,79700,46600,87700,2265.92
+WED0388,2016-03-22,2016,3,March,Summer,Tuesday,Delhi,New Delhi,Farmhouse,Sikh,Modern,Both,458,5,2338700,860900,763800,340400,211700,161900,5106.33
+WED0389,2018-08-15,2018,8,August,Monsoon,Wednesday,Delhi,Noida,Hotel,Christian,Destination Wedding,Non-Vegetarian,613,2,881900,236600,378300,117200,69600,80200,1438.66
+WED0390,2015-08-27,2015,8,August,Monsoon,Thursday,Tamil Nadu,Madurai,Hotel,Hindu,Court Marriage,Non-Vegetarian,1087,2,5133200,2042700,1761100,825900,370400,133100,4722.36
+WED0391,2016-06-15,2016,6,June,Monsoon,Wednesday,Punjab,Ludhiana,Heritage Palace,Jain,Court Marriage,Both,976,1,3992200,1363000,1622000,790200,200100,16900,4090.37
+WED0392,2023-04-09,2023,4,April,Summer,Sunday,Telangana,Hyderabad,Beach Venue,Muslim,Court Marriage,Non-Vegetarian,96,3,357700,123600,107900,43000,24900,58300,3726.04
+WED0393,2020-09-06,2020,9,September,Monsoon,Sunday,Rajasthan,Udaipur,Banquet Hall,Jain,Fusion,Vegetarian,877,4,2160400,724500,959300,395800,137400,-56600,2463.4
+WED0394,2020-05-16,2020,5,May,Summer,Saturday,Andhra Pradesh,Tirupati,Farmhouse,Sikh,Traditional,Non-Vegetarian,282,3,1282200,423800,449100,228700,101300,79300,4546.81
+WED0395,2018-05-11,2018,5,May,Summer,Friday,Haryana,Ambala,Banquet Hall,Jain,Fusion,Vegetarian,641,2,2358300,872400,1021600,319200,278000,-132900,3679.1
+WED0396,2019-03-17,2019,3,March,Summer,Sunday,Maharashtra,Pune,Farmhouse,Buddhist,Court Marriage,Both,670,1,2250100,854300,928700,383700,162000,-78600,3358.36
+WED0397,2020-07-28,2020,7,July,Monsoon,Tuesday,West Bengal,Kolkata,Heritage Palace,Muslim,Fusion,Non-Vegetarian,271,2,1158600,354700,354100,139300,65400,245100,4275.28
+WED0398,2020-08-10,2020,8,August,Monsoon,Monday,Goa,Margao,Temple Complex,Muslim,Modern,Non-Vegetarian,800,2,4624500,1383200,1921100,507900,549200,263100,5780.62
+WED0399,2023-02-15,2023,2,February,Winter,Wednesday,Karnataka,Bangalore,Beach Venue,Hindu,Destination Wedding,Both,669,1,1875100,707300,807800,250000,210500,-100500,2802.84
+WED0400,2023-05-12,2023,5,May,Summer,Friday,Goa,Vasco da Gama,Outdoor Garden,Christian,Traditional,Both,264,1,713100,207900,248100,102800,41500,112800,2701.14
+WED0401,2015-03-04,2015,3,March,Summer,Wednesday,Rajasthan,Jaipur,Hotel,Jain,Court Marriage,Vegetarian,707,1,1511300,409900,613100,193900,101500,192900,2137.62
+WED0402,2021-01-23,2021,1,January,Winter,Saturday,Punjab,Ludhiana,Farmhouse,Sikh,Traditional,Vegetarian,862,3,2078400,546400,745700,354300,233600,198400,2411.14
+WED0403,2020-01-01,2020,1,January,Winter,Wednesday,Madhya Pradesh,Jabalpur,Outdoor Garden,Jain,Fusion,Non-Vegetarian,252,2,956100,335200,363300,188700,98400,-29500,3794.05
+WED0404,2023-12-31,2023,12,December,Winter,Sunday,Karnataka,Bangalore,Hotel,Buddhist,Destination Wedding,Non-Vegetarian,367,4,1348700,480900,498800,166100,88600,114300,3674.93
+WED0405,2019-01-28,2019,1,January,Winter,Monday,Punjab,Ludhiana,Temple Complex,Sikh,Modern,Non-Vegetarian,740,3,942900,303400,402500,120900,70200,45900,1274.19
+WED0406,2019-07-20,2019,7,July,Monsoon,Saturday,Kerala,Kochi,Temple Complex,Buddhist,Traditional,Both,715,2,785000,231800,289800,124900,52400,86100,1097.9
+WED0407,2019-04-22,2019,4,April,Summer,Monday,Karnataka,Mysore,Resort,Hindu,Fusion,Both,833,3,6950700,2094500,2808900,815400,673300,558600,8344.18
+WED0408,2020-06-16,2020,6,June,Monsoon,Tuesday,Madhya Pradesh,Jabalpur,Heritage Palace,Hindu,Court Marriage,Non-Vegetarian,703,4,2844700,884300,1108700,479500,261000,111200,4046.51
+WED0409,2022-03-26,2022,3,March,Summer,Saturday,Gujarat,Surat,Hotel,Buddhist,Traditional,Vegetarian,192,1,869100,335000,343700,86900,52400,51100,4526.56
+WED0410,2019-05-17,2019,5,May,Summer,Friday,Kerala,Thiruvananthapuram,Heritage Palace,Jain,Court Marriage,Vegetarian,260,2,1448900,486200,633100,189000,168100,-27500,5572.69
+WED0411,2016-01-01,2016,1,January,Winter,Friday,Andhra Pradesh,Vijayawada,Beach Venue,Jain,Traditional,Vegetarian,351,1,719800,284500,216000,112300,85300,21700,2050.71
+WED0412,2017-08-21,2017,8,August,Monsoon,Monday,Rajasthan,Jaipur,Beach Venue,Sikh,Court Marriage,Both,613,2,2332300,643700,748300,362800,254300,323200,3804.73
+WED0413,2018-03-27,2018,3,March,Summer,Tuesday,West Bengal,Kolkata,Farmhouse,Buddhist,Modern,Vegetarian,123,1,433400,117700,187500,71900,51200,5100,3523.58
+WED0414,2019-08-31,2019,8,August,Monsoon,Saturday,Karnataka,Mangalore,Beach Venue,Sikh,Court Marriage,Both,299,2,1446400,445100,482900,206100,73100,239200,4837.46
+WED0415,2022-12-26,2022,12,December,Winter,Monday,Madhya Pradesh,Bhopal,Beach Venue,Jain,Fusion,Both,640,3,2974000,997000,1206600,331100,248900,190400,4646.88
+WED0416,2023-03-15,2023,3,March,Summer,Wednesday,Karnataka,Mangalore,Heritage Palace,Jain,Fusion,Both,130,3,673100,193000,265600,112000,65200,37300,5177.69
+WED0417,2018-07-03,2018,7,July,Monsoon,Tuesday,Kerala,Kozhikode,Temple Complex,Jain,Traditional,Both,61,5,168900,55200,62600,29300,13400,8400,2768.85
+WED0418,2018-03-30,2018,3,March,Summer,Friday,Goa,Margao,Outdoor Garden,Muslim,Traditional,Both,627,3,1649100,555300,636400,273100,116100,68200,2630.14
+WED0419,2020-06-08,2020,6,June,Monsoon,Monday,Maharashtra,Pune,Hotel,Hindu,Modern,Non-Vegetarian,355,1,1024400,258300,324500,120300,93700,227600,2885.63
+WED0420,2016-12-19,2016,12,December,Winter,Monday,Uttar Pradesh,Agra,Heritage Palace,Christian,Modern,Vegetarian,750,5,2283200,620500,1004800,263500,193400,201000,3044.27
+WED0421,2017-09-01,2017,9,September,Monsoon,Friday,Goa,Margao,Farmhouse,Buddhist,Destination Wedding,Vegetarian,641,2,3245600,1124100,1341500,362200,200400,217400,5063.34
+WED0422,2023-05-15,2023,5,May,Summer,Monday,Rajasthan,Udaipur,Beach Venue,Jain,Modern,Both,909,2,2891100,911300,992600,519600,221900,245700,3180.53
+WED0423,2015-06-18,2015,6,June,Monsoon,Thursday,Kerala,Kozhikode,Temple Complex,Hindu,Court Marriage,Non-Vegetarian,990,2,4361000,1309400,1483000,479000,417800,671800,4405.05
+WED0424,2023-05-27,2023,5,May,Summer,Saturday,Goa,Vasco da Gama,Resort,Muslim,Court Marriage,Both,395,2,3718700,935600,1120300,397100,293000,972700,9414.43
+WED0425,2018-12-10,2018,12,December,Winter,Monday,Telangana,Warangal,Outdoor Garden,Muslim,Fusion,Vegetarian,84,5,75600,19900,33300,12500,8200,1700,900.0
+WED0426,2022-12-10,2022,12,December,Winter,Saturday,Telangana,Hyderabad,Farmhouse,Hindu,Traditional,Non-Vegetarian,1014,2,3570500,1322800,1170100,396600,224600,456400,3521.2
+WED0427,2022-03-01,2022,3,March,Summer,Tuesday,Telangana,Hyderabad,Beach Venue,Sikh,Fusion,Both,1032,1,3148100,822000,1311400,435300,230700,348700,3050.48
+WED0428,2016-12-29,2016,12,December,Winter,Thursday,Haryana,Gurugram,Heritage Palace,Sikh,Traditional,Vegetarian,847,2,4091700,1354700,1492200,660400,235000,349400,4830.81
+WED0429,2015-05-23,2015,5,May,Summer,Saturday,Rajasthan,Jaipur,Outdoor Garden,Hindu,Traditional,Non-Vegetarian,112,4,390800,152400,156200,49500,38700,-6000,3489.29
+WED0430,2020-10-12,2020,10,October,Autumn,Monday,Punjab,Amritsar,Heritage Palace,Buddhist,Destination Wedding,Non-Vegetarian,587,2,4430000,1466400,1331200,865700,475200,291500,7546.85
+WED0431,2019-01-10,2019,1,January,Winter,Thursday,Punjab,Chandigarh,Beach Venue,Christian,Fusion,Vegetarian,905,2,4952800,1872200,1738500,911900,511300,-81100,5472.71
+WED0432,2021-03-21,2021,3,March,Summer,Sunday,Tamil Nadu,Chennai,Resort,Hindu,Destination Wedding,Non-Vegetarian,957,1,2129300,687700,921500,306200,134700,79200,2224.97
+WED0433,2021-08-25,2021,8,August,Monsoon,Wednesday,Maharashtra,Nagpur,Beach Venue,Muslim,Destination Wedding,Vegetarian,603,2,5189600,1929300,2309300,527500,382700,40800,8606.3
+WED0434,2019-07-19,2019,7,July,Monsoon,Friday,Madhya Pradesh,Bhopal,Heritage Palace,Hindu,Modern,Both,694,4,4369700,1116600,1403700,722700,362600,764100,6296.4
+WED0435,2022-11-12,2022,11,November,Winter,Saturday,Maharashtra,Mumbai,Banquet Hall,Buddhist,Modern,Vegetarian,697,4,909500,335700,335100,106500,83100,49100,1304.88
+WED0436,2020-07-29,2020,7,July,Monsoon,Wednesday,Delhi,New Delhi,Resort,Jain,Court Marriage,Vegetarian,257,1,1858600,653800,648000,367200,167900,21700,7231.91
+WED0437,2023-07-28,2023,7,July,Monsoon,Friday,Haryana,Faridabad,Farmhouse,Hindu,Court Marriage,Non-Vegetarian,130,5,181100,56600,73200,28100,14600,8600,1393.08
+WED0438,2016-02-14,2016,2,February,Winter,Sunday,Maharashtra,Mumbai,Beach Venue,Buddhist,Court Marriage,Vegetarian,66,3,483700,188100,196400,77100,33800,-11700,7328.79
+WED0439,2022-10-06,2022,10,October,Autumn,Thursday,Goa,Margao,Farmhouse,Muslim,Modern,Both,327,2,1297100,506800,507900,134600,81200,66600,3966.67
+WED0440,2023-10-11,2023,10,October,Autumn,Wednesday,Delhi,Gurgaon,Beach Venue,Christian,Fusion,Vegetarian,621,2,2087800,551900,739700,367700,183300,245200,3362.0
+WED0441,2022-05-24,2022,5,May,Summer,Tuesday,Goa,Vasco da Gama,Banquet Hall,Muslim,Fusion,Vegetarian,165,1,961500,380100,356900,113100,93200,18200,5827.27
+WED0442,2018-03-13,2018,3,March,Summer,Tuesday,Telangana,Warangal,Outdoor Garden,Muslim,Destination Wedding,Non-Vegetarian,681,1,2847700,1035900,872800,495600,326700,116700,4181.64
+WED0443,2020-06-09,2020,6,June,Monsoon,Tuesday,Goa,Panaji,Hotel,Jain,Traditional,Vegetarian,788,1,2888800,903800,1190400,548400,191000,55200,3665.99
+WED0444,2017-08-29,2017,8,August,Monsoon,Tuesday,Tamil Nadu,Chennai,Resort,Buddhist,Destination Wedding,Non-Vegetarian,275,1,521300,134600,190500,63400,48300,84500,1895.64
+WED0445,2020-02-18,2020,2,February,Winter,Tuesday,Gujarat,Ahmedabad,Temple Complex,Buddhist,Modern,Non-Vegetarian,257,2,568200,144800,218900,72800,32800,98900,2210.89
+WED0446,2023-07-12,2023,7,July,Monsoon,Wednesday,West Bengal,Kolkata,Outdoor Garden,Christian,Modern,Both,210,4,864400,298800,338600,101100,101900,24000,4116.19
+WED0447,2020-11-07,2020,11,November,Winter,Saturday,Delhi,Noida,Heritage Palace,Sikh,Modern,Non-Vegetarian,370,4,2340800,737700,780300,451200,272100,99500,6326.49
+WED0448,2019-09-08,2019,9,September,Monsoon,Sunday,Andhra Pradesh,Visakhapatnam,Heritage Palace,Hindu,Traditional,Both,630,3,3122700,1154500,1321500,453600,208700,-15600,4956.67
+WED0449,2023-03-17,2023,3,March,Summer,Friday,Maharashtra,Nagpur,Farmhouse,Sikh,Modern,Non-Vegetarian,420,3,2527800,885600,819700,368900,227300,226300,6018.57
+WED0450,2023-08-28,2023,8,August,Monsoon,Monday,Uttar Pradesh,Agra,Farmhouse,Muslim,Destination Wedding,Non-Vegetarian,824,1,2851300,1080800,885600,539900,209000,136000,3460.32
+WED0451,2022-10-30,2022,10,October,Autumn,Sunday,West Bengal,Howrah,Resort,Jain,Court Marriage,Both,132,1,690100,269000,260300,131800,52100,-23100,5228.03
+WED0452,2020-03-21,2020,3,March,Summer,Saturday,West Bengal,Howrah,Temple Complex,Jain,Traditional,Non-Vegetarian,229,2,806600,286900,309800,143100,48100,18700,3522.27
+WED0453,2022-04-12,2022,4,April,Summer,Tuesday,Kerala,Kochi,Resort,Sikh,Court Marriage,Both,343,2,2591100,812200,798500,355700,211600,413100,7554.23
+WED0454,2020-04-09,2020,4,April,Summer,Thursday,Haryana,Faridabad,Outdoor Garden,Buddhist,Court Marriage,Non-Vegetarian,685,1,1607200,564100,649300,317900,179700,-103800,2346.28
+WED0455,2015-12-24,2015,12,December,Winter,Thursday,Andhra Pradesh,Vijayawada,Farmhouse,Hindu,Destination Wedding,Non-Vegetarian,146,3,286000,101400,107100,53600,24700,-800,1958.9
+WED0456,2022-08-27,2022,8,August,Monsoon,Saturday,Rajasthan,Udaipur,Heritage Palace,Jain,Modern,Non-Vegetarian,570,3,3007200,780200,1295400,370600,349800,211200,5275.79
+WED0457,2018-11-05,2018,11,November,Winter,Monday,West Bengal,Durgapur,Heritage Palace,Buddhist,Fusion,Both,731,1,5147100,1630500,1778900,582600,541800,613300,7041.18
+WED0458,2020-06-06,2020,6,June,Monsoon,Saturday,Rajasthan,Jaipur,Banquet Hall,Christian,Fusion,Vegetarian,475,1,2287600,784200,741500,351200,143600,267100,4816.0
+WED0459,2022-06-22,2022,6,June,Monsoon,Wednesday,Madhya Pradesh,Jabalpur,Resort,Muslim,Modern,Vegetarian,92,3,778900,246200,276900,93900,77500,84400,8466.3
+WED0460,2019-03-08,2019,3,March,Summer,Friday,Gujarat,Ahmedabad,Farmhouse,Sikh,Court Marriage,Both,411,1,371800,144900,154400,72400,42700,-42600,904.62
+WED0461,2020-09-09,2020,9,September,Monsoon,Wednesday,Madhya Pradesh,Jabalpur,Heritage Palace,Christian,Fusion,Non-Vegetarian,637,2,4265800,1532600,1869900,571100,246800,45400,6696.7
+WED0462,2022-08-09,2022,8,August,Monsoon,Tuesday,Maharashtra,Mumbai,Outdoor Garden,Jain,Traditional,Vegetarian,461,2,1980800,601400,691200,318500,126100,243600,4296.75
+WED0463,2017-03-12,2017,3,March,Summer,Sunday,Goa,Margao,Heritage Palace,Hindu,Traditional,Both,1093,2,11367900,3870500,4282700,1200500,1099000,915200,10400.64
+WED0464,2019-02-23,2019,2,February,Winter,Saturday,Madhya Pradesh,Indore,Banquet Hall,Sikh,Fusion,Non-Vegetarian,499,5,2447900,933000,766500,423000,198500,126900,4905.61
+WED0465,2018-03-28,2018,3,March,Summer,Wednesday,Goa,Margao,Beach Venue,Muslim,Destination Wedding,Vegetarian,651,3,3897600,1552200,1476400,520500,449500,-101000,5987.1
+WED0466,2015-01-28,2015,1,January,Winter,Wednesday,West Bengal,Kolkata,Beach Venue,Sikh,Fusion,Vegetarian,795,4,4913600,1375300,2087500,633600,414400,402800,6180.63
+WED0467,2018-05-29,2018,5,May,Summer,Tuesday,Rajasthan,Jodhpur,Heritage Palace,Sikh,Court Marriage,Vegetarian,123,1,443200,153100,141200,73800,31100,44000,3603.25
+WED0468,2022-03-26,2022,3,March,Summer,Saturday,Andhra Pradesh,Tirupati,Hotel,Muslim,Traditional,Non-Vegetarian,554,4,2756800,716800,1135300,435900,247000,221800,4976.17
+WED0469,2020-05-03,2020,5,May,Summer,Sunday,Telangana,Nizamabad,Temple Complex,Buddhist,Traditional,Both,800,4,2572900,969400,834700,272300,186200,310300,3216.12
+WED0470,2016-10-30,2016,10,October,Autumn,Sunday,Karnataka,Mysore,Temple Complex,Hindu,Fusion,Non-Vegetarian,1026,3,2354800,691100,893500,456000,202400,111800,2295.13
+WED0471,2021-09-18,2021,9,September,Monsoon,Saturday,Karnataka,Bangalore,Temple Complex,Muslim,Court Marriage,Non-Vegetarian,751,2,3123800,908100,1264200,425600,273000,252900,4159.52
+WED0472,2016-07-14,2016,7,July,Monsoon,Thursday,Karnataka,Bangalore,Temple Complex,Jain,Fusion,Non-Vegetarian,471,1,1050000,405900,331100,121200,68800,123000,2229.3
+WED0473,2021-11-17,2021,11,November,Winter,Wednesday,Andhra Pradesh,Tirupati,Hotel,Buddhist,Court Marriage,Non-Vegetarian,521,3,2421300,647700,774100,246300,180100,573100,4647.41
+WED0474,2021-09-13,2021,9,September,Monsoon,Monday,Karnataka,Mysore,Farmhouse,Jain,Fusion,Both,361,2,332400,123700,110800,61700,19900,16300,920.78
+WED0475,2016-06-17,2016,6,June,Monsoon,Friday,Karnataka,Bangalore,Hotel,Hindu,Destination Wedding,Vegetarian,97,1,386100,99000,122100,69200,33200,62600,3980.41
+WED0476,2015-06-27,2015,6,June,Monsoon,Saturday,Delhi,Noida,Banquet Hall,Hindu,Fusion,Vegetarian,258,5,630700,175200,222500,68800,68900,95300,2444.57
+WED0477,2018-12-13,2018,12,December,Winter,Thursday,Punjab,Ludhiana,Resort,Muslim,Court Marriage,Both,704,3,5478100,1804100,2231600,1076000,339800,26600,7781.39
+WED0478,2016-02-09,2016,2,February,Winter,Tuesday,Maharashtra,Nagpur,Heritage Palace,Muslim,Court Marriage,Non-Vegetarian,764,2,5983900,1658300,2113700,825500,388900,997500,7832.33
+WED0479,2016-05-21,2016,5,May,Summer,Saturday,Delhi,Noida,Farmhouse,Sikh,Traditional,Non-Vegetarian,579,2,2203800,659400,699400,282900,202800,359300,3806.22
+WED0480,2017-07-14,2017,7,July,Monsoon,Friday,Haryana,Gurugram,Outdoor Garden,Jain,Destination Wedding,Non-Vegetarian,243,1,1068800,410600,449300,207200,80900,-79200,4398.35
+WED0481,2022-07-15,2022,7,July,Monsoon,Friday,Telangana,Warangal,Heritage Palace,Hindu,Destination Wedding,Both,992,1,2034000,720600,908500,354200,228800,-178100,2050.4
+WED0482,2018-10-19,2018,10,October,Autumn,Friday,Gujarat,Ahmedabad,Beach Venue,Muslim,Court Marriage,Vegetarian,288,3,2249000,656200,915400,355800,155400,166200,7809.03
+WED0483,2018-12-29,2018,12,December,Winter,Saturday,Telangana,Warangal,Beach Venue,Sikh,Court Marriage,Non-Vegetarian,694,1,3843200,1105300,1439600,625800,228400,444100,5537.75
+WED0484,2020-08-02,2020,8,August,Monsoon,Sunday,Maharashtra,Mumbai,Farmhouse,Buddhist,Traditional,Non-Vegetarian,669,3,3044300,1045100,957300,327700,312400,401800,4550.52
+WED0485,2017-04-07,2017,4,April,Summer,Friday,Goa,Margao,Heritage Palace,Christian,Destination Wedding,Both,317,1,2481100,626900,1028700,493900,276900,54700,7826.81
+WED0486,2019-03-22,2019,3,March,Summer,Friday,Uttar Pradesh,Agra,Banquet Hall,Sikh,Destination Wedding,Vegetarian,387,2,802200,285500,299800,91000,80300,45600,2072.87
+WED0487,2022-07-27,2022,7,July,Monsoon,Wednesday,Delhi,Gurgaon,Heritage Palace,Sikh,Court Marriage,Non-Vegetarian,901,2,5599200,2215200,2197900,757400,663200,-234500,6214.43
+WED0488,2015-07-04,2015,7,July,Monsoon,Saturday,Maharashtra,Nagpur,Temple Complex,Muslim,Fusion,Both,647,2,866800,261100,272700,116600,65000,151400,1339.72
+WED0489,2017-10-11,2017,10,October,Autumn,Wednesday,Telangana,Hyderabad,Hotel,Muslim,Fusion,Both,117,3,520600,139100,169400,80100,27400,104600,4449.57
+WED0490,2020-10-09,2020,10,October,Autumn,Friday,West Bengal,Durgapur,Banquet Hall,Sikh,Fusion,Both,707,1,3492700,1071100,1252300,549200,372300,247800,4940.17
+WED0491,2018-10-08,2018,10,October,Autumn,Monday,Telangana,Hyderabad,Temple Complex,Sikh,Court Marriage,Vegetarian,828,4,4033700,1130500,1594600,796300,223000,289300,4871.62
+WED0492,2017-12-22,2017,12,December,Winter,Friday,Tamil Nadu,Coimbatore,Beach Venue,Hindu,Fusion,Vegetarian,962,2,2157800,570100,756400,230300,228900,372100,2243.04
+WED0493,2023-12-03,2023,12,December,Winter,Sunday,Tamil Nadu,Coimbatore,Outdoor Garden,Hindu,Fusion,Non-Vegetarian,959,1,1573100,488200,619400,228600,162700,74200,1640.35
+WED0494,2022-11-20,2022,11,November,Winter,Sunday,Maharashtra,Nagpur,Heritage Palace,Jain,Modern,Vegetarian,726,2,8570200,3347300,3255900,1383600,889900,-306500,11804.68
+WED0495,2022-01-11,2022,1,January,Winter,Tuesday,Punjab,Chandigarh,Resort,Hindu,Court Marriage,Non-Vegetarian,684,2,3799600,1198000,1321500,695400,207100,377600,5554.97
+WED0496,2018-03-21,2018,3,March,Summer,Wednesday,West Bengal,Howrah,Outdoor Garden,Buddhist,Modern,Both,665,2,1191500,340500,384300,122500,126100,218100,1791.73
+WED0497,2019-11-22,2019,11,November,Winter,Friday,Uttar Pradesh,Varanasi,Resort,Sikh,Traditional,Vegetarian,436,1,3205600,886000,1371600,629500,269300,49200,7352.29
+WED0498,2018-07-09,2018,7,July,Monsoon,Monday,Haryana,Faridabad,Hotel,Jain,Fusion,Non-Vegetarian,422,2,1528100,585000,549400,281100,166600,-54000,3621.09
+WED0499,2020-08-11,2020,8,August,Monsoon,Tuesday,Punjab,Chandigarh,Outdoor Garden,Hindu,Court Marriage,Non-Vegetarian,190,2,795700,238200,308500,110600,81500,56900,4187.89
+WED0500,2016-08-13,2016,8,August,Monsoon,Saturday,West Bengal,Kolkata,Resort,Hindu,Modern,Non-Vegetarian,631,2,3738400,1233700,1513800,416100,329700,245100,5924.56
